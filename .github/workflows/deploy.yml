@@ -31,7 +31,7 @@ jobs:
 
       - name: Build production website
         run: |
-          python3 tools/build_release.py ../public-site --url https://shaquilbrito.github.io/shaquil-brito-website/
+          python3 tools/build_release.py ../public-site --url https://shaquilbrito.me/
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
