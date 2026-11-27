@@ -1,0 +1,14 @@
+/* The photographic journal has no continuous animations or third-party dependencies. */
+.memory-filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.6rem 0 2rem}
+.memory-filter{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:.55rem 1rem;font:inherit;font-size:.85rem;cursor:pointer}
+.memory-filter[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.memory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.35rem;align-items:start}
+.memory-photo{margin:0;min-width:0}.memory-open{display:block;width:100%;padding:0;border:0;background:var(--surface2);border-radius:8px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/3}
+.memory-open img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+@media(hover:hover) and (pointer:fine){[data-motion=on] .memory-open:hover img{transform:scale(1.035)}}
+.memory-photo figcaption{display:grid;gap:.35rem;padding:.8rem .1rem 0}.memory-photo figcaption strong{font-size:1.05rem}.memory-photo figcaption p{font-size:.84rem;line-height:1.5;margin:0;color:var(--muted)}.memory-photo figcaption .mono{font-size:.7rem}
+.memory-dialog{background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:0;width:min(900px,94vw);max-width:94vw;max-height:92vh;overflow:auto;margin:auto;box-shadow:0 24px 80px #0005}
+.memory-dialog::backdrop{background:#080d18d9}.memory-dialog-inner{padding:1rem;display:grid;gap:.8rem}.memory-dialog-top,.memory-dialog-controls{display:flex;align-items:center;justify-content:space-between;gap:.75rem}.memory-dialog-top h3{margin:0;font-size:1.15rem}.memory-dialog img{display:block;width:100%;height:min(59vh,650px);object-fit:contain;background:var(--bg);border-radius:6px}.memory-dialog p{color:var(--muted);margin:0;font-size:.9rem}.memory-dialog button{font:inherit;color:var(--text);border:1px solid var(--line);border-radius:6px;background:var(--surface2);padding:.55rem .8rem;cursor:pointer}.memory-dialog button:disabled{opacity:.5;cursor:default}
+.case-development-photo{margin:2rem 0}.case-development-photo img{width:100%;max-height:420px;object-fit:contain;background:var(--surface2);border-radius:8px}.case-development-photo figcaption{color:var(--muted);font-size:.85rem;margin:.5rem 0}
+@media(max-width:800px){.memory-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3rem .8rem}}@media(max-width:480px){.memory-grid{grid-template-columns:1fr}.memory-dialog img{height:48vh}}
+@media(prefers-reduced-motion:reduce){.memory-open img{transition:none}}

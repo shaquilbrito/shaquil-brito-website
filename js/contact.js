@@ -1,0 +1,5 @@
+import { $ } from './utils.js?v=1.9.1';
+export const validEmail = value => typeof value === 'string' && /^[^\s@?&#]+@[^\s@?&#]+\.[^\s@?&#]+$/.test(value);
+export function initContact(social, i18n) { const form = $('#contact-form'); if (!form)
+    return () => { }; const status = $('#contact-status'), button = $('#contact-submit'); const email = validEmail(social.email) ? social.email : ''; let requested = false; function update() { button.disabled = !email; status.textContent = i18n.t(email ? (requested ? 'contact.opened' : 'contact.ready') : 'contact.notready'); } form.addEventListener('submit', e => { e.preventDefault(); if (!email || !form.reportValidity())
+    return; const data = new FormData(form), subject = String(data.get('subject')).trim(), body = `${data.get('name')} <${data.get('email')}>\n\n${data.get('message')}`; requested = true; update(); location.href = `mailto:${encodeURIComponent(email).replace('%40', '@')}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`; }); update(); return update; }

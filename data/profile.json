@@ -1,0 +1,202 @@
+{
+  "name": "Shaquil Brito",
+  "username": "shaquilbrito",
+  "university": {
+    "en": "Eduardo Mondlane University",
+    "pt": "Universidade Eduardo Mondlane"
+  },
+  "role": {
+    "en": "Computer Engineering Student",
+    "pt": "Estudante de Engenharia Informática"
+  },
+  "location": {
+    "en": "Maputo, Mozambique",
+    "pt": "Maputo, Moçambique"
+  },
+  "slogan": "Where Logic Meets Art.",
+  "bio": {
+    "en": "I study Computer Engineering at Eduardo Mondlane University in Maputo. I build web applications with Python and Django and want to use technology to solve real problems in Mozambique.",
+    "pt": "Estudo Engenharia Informática na Universidade Eduardo Mondlane, em Maputo. Desenvolvo aplicações web com Python e Django e quero usar a tecnologia para resolver problemas reais em Moçambique."
+  },
+  "about": {
+    "en": "Greetings! I’m Shaquil Zurate Brito, better known as Shaquil or Brito. I’m from Maputo. My interest in computing began through a friend who was studying Telecommunications. I was drawn to hacking and programming, and wanted to understand how systems work.\n\nIn ninth grade, in 2020, my friend and I began exploring ideas, making things, learning about sales and entrepreneurship. In 2025 I entered Eduardo Mondlane University to study Computer Engineering. In 2026 I am completing my second year. I build applications and learn through practice.\n\nOutside computing, I enjoy philosophy, poetry and entrepreneurship. I consider myself a perfectionist, and ethics is a fundamental value for me. My ambition is to become an engineer and an entrepreneur, contributing to Mozambique’s technological development.",
+    "pt": "Saudações! Sou Shaquil Zurate Brito, mais conhecido como Shaquil ou Brito. Sou natural de Maputo. O meu interesse pela informática surgiu através de um amigo que estudava Telecomunicações. A curiosidade pelo hacking e pela programação levou-me a querer compreender como funcionam os sistemas.\n\nNa 9.ª classe, em 2020, eu e o meu amigo começámos a explorar ideias, desenvolver coisas e aprender sobre vendas e empreendedorismo. Em 2025 ingressei na Universidade Eduardo Mondlane para estudar Engenharia Informática. Em 2026 estou a finalizar o segundo ano. Desenvolvo aplicações e aprendo através da prática.\n\nPara além da informática, gosto de filosofia, poesia e empreendedorismo. Considero-me perfeccionista e a ética é um valor fundamental para mim. A minha ambição é tornar-me engenheiro e empresário, contribuindo para o desenvolvimento tecnológico de Moçambique."
+  },
+  "portrait": "assets/images/profile/portrait-real.webp",
+  "portraitIsPlaceholder": false,
+  "resumePdf": {
+    "en": "assets/documents/Shaquil_Brito_CV_EN.pdf",
+    "pt": "assets/documents/Shaquil_Brito_CV_PT.pdf"
+  },
+  "domain": "",
+  "interests": [
+    {
+      "en": "Backend engineering",
+      "pt": "Desenvolvimento backend"
+    },
+    {
+      "en": "Web development",
+      "pt": "Desenvolvimento web"
+    },
+    {
+      "en": "Software engineering",
+      "pt": "Engenharia de software"
+    },
+    {
+      "en": "Management systems",
+      "pt": "Sistemas de gestão"
+    },
+    {
+      "en": "API and payment integrations",
+      "pt": "Integração de APIs e pagamentos"
+    },
+    {
+      "en": "Linux systems",
+      "pt": "Sistemas Linux"
+    },
+    {
+      "en": "Databases",
+      "pt": "Bases de dados"
+    },
+    {
+      "en": "Cybersecurity foundations",
+      "pt": "Fundamentos de segurança informática"
+    },
+    {
+      "en": "Educational technology",
+      "pt": "Tecnologia educativa"
+    },
+    {
+      "en": "Digital entrepreneurship",
+      "pt": "Empreendedorismo digital"
+    },
+    {
+      "en": "Digital transformation",
+      "pt": "Transformação digital"
+    },
+    {
+      "en": "Mobile development",
+      "pt": "Desenvolvimento mobile"
+    },
+    {
+      "en": "Product design & user validation",
+      "pt": "Concepção de produtos e validação com utilizadores"
+    },
+    {
+      "en": "Reliable and accessible digital systems",
+      "pt": "Sistemas digitais fiáveis e acessíveis"
+    }
+  ],
+  "certifications": [
+    {
+      "en": "Galactic Problem Solver — NASA Space Apps Challenge 2026, certificate of participation (14–15 November 2026).",
+      "pt": "Galactic Problem Solver — NASA Space Apps Challenge 2026, certificado de participação (14–15 de Novembro de 2026)."
+    }
+  ],
+  "experience": [],
+  "languages": [
+    {
+      "en": "Portuguese — spoken language",
+      "pt": "Português — língua que falo"
+    },
+    {
+      "en": "English — currently learning",
+      "pt": "Inglês — em aprendizagem"
+    }
+  ],
+  "events": [
+    {
+      "en": "NASA Space Apps Challenge 2026 — team participant; co-developed a space mission design game.",
+      "pt": "NASA Space Apps Challenge 2026 — participante em equipa; desenvolvimento colaborativo de um jogo de concepção de missões espaciais."
+    },
+    {
+      "en": "FACIM 2025 — accompanied a UEM alumnus engineer presenting his machine; mentorship and discovery of other projects.",
+      "pt": "FACIM 2025 — acompanhamento de um engenheiro antigo estudante da UEM na apresentação da sua máquina; mentoria e contacto com outros projectos."
+    },
+    {
+      "en": "TVM — academic visit for Multimedia Systems, 30 October 2026.",
+      "pt": "TVM — visita académica no âmbito de Sistemas de Multimédia, 30 de Outubro de 2026."
+    }
+  ],
+  "strengths": [
+    {
+      "en": "Problem solving",
+      "pt": "Resolução de problemas"
+    },
+    {
+      "en": "Independent learning",
+      "pt": "Aprendizagem autónoma"
+    },
+    {
+      "en": "Analytical thinking",
+      "pt": "Pensamento analítico"
+    },
+    {
+      "en": "Persistence",
+      "pt": "Persistência"
+    },
+    {
+      "en": "Creativity and initiative",
+      "pt": "Criatividade e iniciativa"
+    },
+    {
+      "en": "Adaptability",
+      "pt": "Adaptabilidade"
+    },
+    {
+      "en": "Organisation and planning",
+      "pt": "Organização e planeamento"
+    },
+    {
+      "en": "Results-oriented mindset",
+      "pt": "Orientação para resultados"
+    },
+    {
+      "en": "Teamwork and technical feedback",
+      "pt": "Trabalho em equipa e feedback técnico"
+    },
+    {
+      "en": "Iterative development and user feedback",
+      "pt": "Desenvolvimento iterativo e feedback dos utilizadores"
+    },
+    {
+      "en": "Technical communication",
+      "pt": "Comunicação técnica"
+    }
+  ],
+  "goals": [
+    {
+      "en": "Deepen software engineering and backend development skills.",
+      "pt": "Aprofundar competências em engenharia de software e desenvolvimento backend."
+    },
+    {
+      "en": "Build practical systems that solve real problems and participate in more complex team projects.",
+      "pt": "Desenvolver sistemas que resolvam problemas reais e participar em projectos de equipa mais complexos."
+    },
+    {
+      "en": "Gain professional experience and explore remote and international collaboration opportunities.",
+      "pt": "Adquirir experiência profissional e explorar oportunidades remotas e de colaboração internacional."
+    },
+    {
+      "en": "Develop digital products and services that contribute to Mozambique’s digital transformation.",
+      "pt": "Desenvolver produtos e serviços digitais que contribuam para a transformação digital de Moçambique."
+    },
+    {
+      "en": "Explore Spring Boot, Docker and cloud deployment as next learning steps.",
+      "pt": "Explorar Spring Boot, Docker e publicação na cloud como próximos passos de aprendizagem."
+    },
+    {
+      "en": "Deepen mobile development and cybersecurity foundations through supervised practice.",
+      "pt": "Aprofundar desenvolvimento mobile e fundamentos de segurança informática através de prática orientada."
+    }
+  ],
+  "resumeSummary": {
+    "en": "Computer Engineering student with practical experience in Python and Django web applications, relational data modelling and business logic. Seeking internships and software development collaborations.",
+    "pt": "Estudante de Engenharia Informática com experiência prática em aplicações web Python e Django, modelação relacional e lógica de negócio. Procuro oportunidades de estágio e colaboração em desenvolvimento de software."
+  },
+  "fullName": "Shaquil Zurate Brito",
+  "educationPeriod": {
+    "en": "2025–present · completing my second year (2026)",
+    "pt": "2025–presente · a finalizar o segundo ano (2026)"
+  }
+}

@@ -1,0 +1,773 @@
+[
+  {
+    "id": "space-mission",
+    "name": "Space Mission Design Game",
+    "category": {
+      "en": "Game Development",
+      "pt": "Desenvolvimento de jogos"
+    },
+    "description": {
+      "en": "A space mission design game built with my team during the NASA Space Apps Challenge.",
+      "pt": "Jogo de concepção de missões espaciais desenvolvido com a minha equipa durante o NASA Space Apps Challenge."
+    },
+    "details": {
+      "en": "A collaborative hackathon game centred on designing space missions. The public game can be explored through the live demo.",
+      "pt": "Jogo colaborativo de hackathon centrado na concepção de missões espaciais. A versão pública pode ser explorada através da demonstração."
+    },
+    "technologies": [
+      "Python",
+      "Flask",
+      "Socket.IO",
+      "WebRTC"
+    ],
+    "image": "assets/images/projects/space-mission.svg",
+    "imageAlt": {
+      "en": "Original conceptual illustration for Space Mission Design Game; not a screenshot.",
+      "pt": "Ilustração conceptual original de Space Mission Design Game; não é uma captura de ecrã."
+    },
+    "status": "hackathon",
+    "date": "2026-11-14–15",
+    "github": "https://github.com/shaquilbrito/Nasa-project-hackatoon",
+    "demo": "https://game.spacemission.earth/",
+    "team": {
+      "en": "Team project",
+      "pt": "Projecto de equipa"
+    },
+    "featured": true,
+    "published": true,
+    "problem": {
+      "en": "Explore space mission design through an interactive game.",
+      "pt": "Explorar a concepção de missões espaciais através de um jogo interactivo."
+    },
+    "solution": {
+      "en": "A game developed collaboratively during the NASA Space Apps Challenge.",
+      "pt": "Um jogo desenvolvido em colaboração durante o NASA Space Apps Challenge."
+    },
+    "contribution": {
+      "en": "Participated in the challenge and contributed to the team game. Specific responsibilities and technical stack are to be documented.",
+      "pt": "Participei no desafio e contribuí para o jogo da equipa. As responsabilidades específicas e tecnologias serão documentadas posteriormente."
+    },
+    "features": [
+      {
+        "en": "Team-based hackathon project",
+        "pt": "Projecto de hackathon em equipa"
+      },
+      {
+        "en": "Public game demo",
+        "pt": "Demonstração pública do jogo"
+      }
+    ],
+    "challenges": [],
+    "lessons": [],
+    "future": [],
+    "publicPath": "project-space-mission.html"
+  },
+  {
+    "id": "water-management",
+    "name": "Sistema de Gestão de Água",
+    "category": {
+      "en": "Web Development",
+      "pt": "Desenvolvimento web"
+    },
+    "description": {
+      "en": "Water supply management, from meter readings to monthly billing and customer receipts.",
+      "pt": "Gestão de abastecimento de água, das leituras dos contadores à facturação mensal e aos comprovativos dos clientes."
+    },
+    "details": {
+      "en": "A Django system that connects customer management, meter readings, monthly billing and payment records. Each owner manages their own customers; a separate customer portal provides access to invoices and receipts.",
+      "pt": "Sistema Django que liga a gestão de clientes, leituras, facturação mensal e registos de pagamentos. Cada proprietário gere os seus clientes; um portal individual permite consultar facturas e comprovativos."
+    },
+    "technologies": [
+      "Python",
+      "Django",
+      "SQLite",
+      "Chart.js",
+      "HTML",
+      "CSS"
+    ],
+    "image": "assets/images/projects/water-management.svg",
+    "imageAlt": {
+      "en": "Original conceptual illustration for Sistema de Gestão de Água; not a screenshot.",
+      "pt": "Ilustração conceptual original de Sistema de Gestão de Água; não é uma captura de ecrã."
+    },
+    "status": "in-progress",
+    "date": "2026",
+    "github": "",
+    "demo": "",
+    "team": {
+      "en": "Individual project",
+      "pt": "Projecto individual"
+    },
+    "featured": true,
+    "published": true,
+    "problem": {
+      "en": "Keep consumption, invoices and payments consistent instead of managing them as disconnected records.",
+      "pt": "Manter consumos, facturas e pagamentos consistentes, em vez de os gerir como registos separados."
+    },
+    "solution": {
+      "en": "Relational models and a dedicated billing module compute consumption from meter readings, generate one invoice per customer and month, and track balances. Owners use an authenticated dashboard; customers have individual portal links.",
+      "pt": "Modelos relacionais e um módulo de facturação calculam o consumo a partir das leituras, geram uma factura por cliente e mês e acompanham os saldos. Os proprietários usam um painel autenticado; os clientes têm ligações individuais para o portal."
+    },
+    "contribution": {
+      "en": "I developed the system individually, from its data model to billing and customer-facing features.",
+      "pt": "Desenvolvi o sistema individualmente, desde a modelação dos dados até à facturação e às funcionalidades destinadas aos clientes."
+    },
+    "features": [
+      {
+        "en": "Owner-scoped customer and meter management",
+        "pt": "Gestão de clientes e contadores por proprietário"
+      },
+      {
+        "en": "Monthly billing from meter readings; duplicate invoice constraint",
+        "pt": "Facturação mensal a partir das leituras; restrição contra facturas duplicadas"
+      },
+      {
+        "en": "Configurable tariffs, payment deadlines and late fees",
+        "pt": "Tarifas, prazos e multas configuráveis"
+      },
+      {
+        "en": "Full or partial payment records and balance updates",
+        "pt": "Registo de pagamentos totais ou parciais e actualização dos saldos"
+      },
+      {
+        "en": "Customer portal, payment notices and printable receipts",
+        "pt": "Portal do cliente, avisos de pagamento e comprovativos imprimíveis"
+      },
+      {
+        "en": "WhatsApp reminder links, dashboard charts and monthly reports",
+        "pt": "Ligações de lembrete por WhatsApp, gráficos e relatórios mensais"
+      }
+    ],
+    "challenges": [
+      {
+        "en": "Business rule: prevent duplicate monthly invoices and skip incomplete meter readings.",
+        "pt": "Regra de negócio: evitar facturas mensais duplicadas e ignorar leituras incompletas."
+      },
+      {
+        "en": "Keep access to customer records and receipts separated by owner or customer.",
+        "pt": "Separar o acesso aos registos e comprovativos por proprietário ou cliente."
+      }
+    ],
+    "lessons": [],
+    "future": [
+      {
+        "en": "Implement automatic M-Pesa and e-Mola payment processing and test the integration before production use.",
+        "pt": "Implementar o processamento automático de pagamentos por M-Pesa e e-Mola e testar a integração antes da utilização em produção."
+      }
+    ],
+    "caseStudy": {
+      "steps": [
+        {
+          "en": "Customer & meter",
+          "pt": "Cliente e contador"
+        },
+        {
+          "en": "Reading",
+          "pt": "Leitura"
+        },
+        {
+          "en": "Monthly invoice",
+          "pt": "Factura mensal"
+        },
+        {
+          "en": "Payment & receipt",
+          "pt": "Pagamento e comprovativo"
+        }
+      ],
+      "testCount": 33,
+      "verification": {
+        "en": "Tests cover portal access, payment notices, receipts and WhatsApp links.",
+        "pt": "Os testes abrangem acesso ao portal, avisos de pagamento, comprovativos e ligações WhatsApp."
+      },
+      "limitations": {
+        "en": "Private repository. Test count reported for the latest stabilization; not rerun during this website update.",
+        "pt": "Repositório privado. Número de testes reportado na última estabilização; não executados novamente nesta actualização do website."
+      }
+    },
+    "workflow": {
+      "en": "I developed the system individually, using the free plans of Claude and ChatGPT for occasional assistance.",
+      "pt": "Desenvolvi o sistema individualmente, recorrendo aos planos gratuitos do Claude e do ChatGPT para assistência pontual."
+    },
+    "origin": {
+      "en": "The idea came from conversations with a water supplier in my neighbourhood, as well as suggestions from colleagues and a lecturer. I started building it in 2026 for real clients, not just as an academic exercise.",
+      "pt": "A ideia surgiu a partir de um proprietário de um serviço de água do meu bairro, de alguns colegas e de um docente. Comecei a desenvolver o sistema em 2026, para clientes reais e não apenas como exercício académico."
+    },
+    "currentState": {
+      "en": "The core management and billing features are implemented in the reviewed code. Automatic M-Pesa and e-Mola payments are still outstanding. Intended for real clients; active deployments and customer numbers have not been verified.",
+      "pt": "As funcionalidades centrais de gestão e facturação estão implementadas no código analisado. Falta implementar a automatização dos pagamentos por M-Pesa e e-Mola. O sistema destina-se a clientes reais; a utilização em produção e o número de clientes não foram verificados."
+    },
+    "repositoryVisibility": "private",
+    "publicPath": "project-water-management.html"
+  },
+  {
+    "id": "sistema-qi",
+    "name": "Sistema QI",
+    "category": {
+      "en": "Web Development",
+      "pt": "Desenvolvimento web"
+    },
+    "description": {
+      "en": "Timed reasoning assessments with question sampling, scoring, feedback and configurable paid access.",
+      "pt": "Avaliações temporizadas de raciocínio com sorteio de perguntas, pontuação, feedback e acesso pago configurável."
+    },
+    "details": {
+      "en": "A Django platform for online reasoning assessments, with timed sessions, weighted scoring, question auditing, calibration and payment workflows. Psychometric validation has not been established.",
+      "pt": "Plataforma Django de avaliação de raciocínio online, com sessões temporizadas, pontuação ponderada, auditoria de perguntas, calibração e fluxos de pagamento. A validação psicométrica ainda não foi estabelecida."
+    },
+    "technologies": [
+      "Python",
+      "Django",
+      "SQLite",
+      "HTML",
+      "CSS",
+      "PayPal API"
+    ],
+    "image": "assets/images/projects/sistema-qi.svg",
+    "imageAlt": {
+      "en": "Original conceptual illustration for Sistema QI; not a screenshot.",
+      "pt": "Ilustração conceptual original de Sistema QI; não é uma captura de ecrã."
+    },
+    "status": "in-progress",
+    "date": "2026",
+    "github": "",
+    "demo": "",
+    "team": {
+      "en": "Individual project",
+      "pt": "Projecto individual"
+    },
+    "featured": true,
+    "published": true,
+    "problem": {
+      "en": "Create a structured online assessment that maintains consistent sessions and results across requests.",
+      "pt": "Criar uma avaliação online estruturada que mantenha sessões e resultados consistentes entre pedidos."
+    },
+    "solution": {
+      "en": "Django models store questions, options, sessions, answers and results. Sampling respects category and difficulty quotas when the bank contains enough items; scoring and elapsed time are handled on the server.",
+      "pt": "Os modelos Django guardam perguntas, opções, sessões, respostas e resultados. O sorteio respeita quotas de categoria e dificuldade quando o banco tem itens suficientes; a pontuação e o tempo decorrido são tratados no servidor."
+    },
+    "contribution": {
+      "en": "I developed the platform individually, including question management, timed sessions and scoring.",
+      "pt": "Desenvolvi a plataforma individualmente, incluindo a gestão de perguntas, as sessões temporizadas e o cálculo de pontuações."
+    },
+    "features": [
+      {
+        "en": "Four reasoning categories and difficulty-based question sampling",
+        "pt": "Quatro categorias de raciocínio e sorteio por dificuldade"
+      },
+      {
+        "en": "Server-side timing, session persistence and pause handling",
+        "pt": "Controlo temporal no servidor, persistência de sessões e gestão de pausas"
+      },
+      {
+        "en": "Weighted scoring, category breakdown and provisional estimates",
+        "pt": "Pontuação ponderada, resultados por categoria e estimativas provisórias"
+      },
+      {
+        "en": "Question generators, audit commands and statistical calibration tools",
+        "pt": "Geradores de perguntas, comandos de auditoria e ferramentas de calibração estatística"
+      },
+      {
+        "en": "Pilot mode, participant comments and beta analysis commands",
+        "pt": "Modo piloto, comentários dos participantes e comandos de análise beta"
+      },
+      {
+        "en": "Tests with real participants to collect normalisation data (author report)",
+        "pt": "Testes com participantes reais para recolha de dados de normalização (relato do autor)"
+      },
+      {
+        "en": "PayPal order creation and capture verification implemented; live transactions not verified",
+        "pt": "Criação de ordens PayPal e verificação de captura implementadas; transacções reais não verificadas"
+      },
+      {
+        "en": "M-Pesa and e-Mola options use development-only simulation",
+        "pt": "As opções M-Pesa e e-Mola utilizam simulação apenas em desenvolvimento"
+      }
+    ],
+    "challenges": [
+      {
+        "en": "Keep question timing consistent across reloads and check payment confirmation before unlocking results.",
+        "pt": "Manter o tempo das perguntas consistente entre recarregamentos e verificar o pagamento antes de desbloquear resultados."
+      }
+    ],
+    "lessons": [],
+    "future": [
+      {
+        "en": "Validate the assessment statistically and independently before making psychometric claims. Confirm live payment integration before accepting real payments.",
+        "pt": "Validar a avaliação estatística e independentemente antes de fazer afirmações psicométricas. Confirmar a integração real de pagamentos antes de aceitar pagamentos reais."
+      }
+    ],
+    "caseStudy": {
+      "steps": [
+        {
+          "en": "Question bank",
+          "pt": "Banco de perguntas"
+        },
+        {
+          "en": "Timed session",
+          "pt": "Sessão temporizada"
+        },
+        {
+          "en": "Score",
+          "pt": "Pontuação"
+        },
+        {
+          "en": "Access & report",
+          "pt": "Acesso e relatório"
+        }
+      ],
+      "testCount": 77,
+      "verification": {
+        "en": "Tests cover question sampling, scoring, payments, calibration, pauses, audits and feedback.",
+        "pt": "Os testes abrangem sorteio, pontuação, pagamentos, calibração, pausas, auditoria e feedback."
+      },
+      "limitations": {
+        "en": "Private repository. Test count reported for the latest stabilization; not rerun during this website update.",
+        "pt": "Repositório privado. Número de testes reportado na última estabilização; não executados novamente nesta actualização do website."
+      }
+    },
+    "workflow": {
+      "en": "I developed the system individually, using the free plans of Claude and ChatGPT for occasional assistance.",
+      "pt": "Desenvolvi o sistema individualmente, recorrendo aos planos gratuitos do Claude e do ChatGPT para assistência pontual."
+    },
+    "origin": {
+      "en": "I started this project in 2026 out of curiosity about online reasoning assessments and how their results could be processed and compared.",
+      "pt": "Comecei este projecto em 2026 por curiosidade sobre as avaliações de raciocínio online e a forma como os seus resultados poderiam ser processados e comparados."
+    },
+    "currentState": {
+      "en": "Calibration work and trials with real participants have been conducted. The platform is operational according to the author; psychometric validation has not been established.",
+      "pt": "Foram realizados trabalhos de calibração e testes com participantes reais. A plataforma está operacional segundo o autor; a validação psicométrica ainda não foi estabelecida."
+    },
+    "developmentPhoto": {
+      "id": "qi-development",
+      "group": "work",
+      "date": "2026",
+      "title": {
+        "en": "Building Sistema QI",
+        "pt": "A desenvolver o Sistema QI"
+      },
+      "caption": {
+        "en": "A real development photograph showing the editor and terminal. Code is obscured to protect the private repository.",
+        "pt": "Fotografia real de desenvolvimento, com editor e terminal. O código está desfocado para proteger o repositório privado."
+      },
+      "image": "assets/images/memories/qi-development.webp",
+      "thumb": "assets/images/memories/qi-development-thumb.webp",
+      "width": 1440,
+      "height": 1080
+    },
+    "repositoryVisibility": "private",
+    "publicPath": "project-sistema-qi.html"
+  },
+  {
+    "id": "sge",
+    "name": "SGE",
+    "category": {
+      "en": "Desktop development",
+      "pt": "Desenvolvimento desktop"
+    },
+    "description": {
+      "en": "Collaborative Java management application.",
+      "pt": "Aplicação de gestão colaborativa em Java."
+    },
+    "details": {
+      "en": "A collaborative academic software project demonstrating object-oriented programming, data structures and a graphical interface.",
+      "pt": "Projecto académico colaborativo que demonstra programação orientada a objectos, estruturas de dados e interface gráfica."
+    },
+    "technologies": [
+      "Java",
+      "Swing"
+    ],
+    "image": "assets/images/projects/sge.svg",
+    "imageAlt": {
+      "en": "Conceptual illustration, not a screenshot.",
+      "pt": "Ilustração conceptual, não é uma captura de ecrã."
+    },
+    "status": "documented",
+    "date": "2026",
+    "github": "https://github.com/Euclides-Gune/SGE",
+    "demo": "",
+    "team": {
+      "en": "Team project",
+      "pt": "Projecto de equipa"
+    },
+    "featured": false,
+    "published": true,
+    "features": [],
+    "challenges": [],
+    "lessons": [],
+    "future": [],
+    "publicPath": "project-sge.html"
+  },
+  {
+    "id": "streamvault",
+    "name": "StreamVault",
+    "category": {
+      "en": "Software Development",
+      "pt": "Desenvolvimento de software"
+    },
+    "description": {
+      "en": "Reference for a software project; details to be verified.",
+      "pt": "Referência para um projecto de software; detalhes a confirmar."
+    },
+    "details": {
+      "en": "Reference for a software project; details to be verified.",
+      "pt": "Referência para um projecto de software; detalhes a confirmar."
+    },
+    "technologies": [],
+    "image": "assets/images/projects/streamvault.svg",
+    "status": "draft",
+    "date": "",
+    "github": "",
+    "demo": "",
+    "team": null,
+    "featured": false,
+    "published": false,
+    "problem": null,
+    "solution": null,
+    "contribution": null,
+    "features": [],
+    "challenges": [],
+    "lessons": [],
+    "future": []
+  },
+  {
+    "id": "history-mysteries",
+    "name": "History Mysteries",
+    "category": {
+      "en": "Educational Technology",
+      "pt": "Tecnologia educativa"
+    },
+    "description": {
+      "en": "Educational game concept; scope and implementation to be documented.",
+      "pt": "Conceito de jogo educativo; âmbito e implementação a documentar."
+    },
+    "details": {
+      "en": "Educational game concept; scope and implementation to be documented.",
+      "pt": "Conceito de jogo educativo; âmbito e implementação a documentar."
+    },
+    "technologies": [],
+    "image": "assets/images/projects/history-mysteries.svg",
+    "status": "draft",
+    "date": "",
+    "github": "",
+    "demo": "",
+    "team": null,
+    "featured": false,
+    "published": false,
+    "problem": null,
+    "solution": null,
+    "contribution": null,
+    "features": [],
+    "challenges": [],
+    "lessons": [],
+    "future": []
+  },
+  {
+    "id": "hospital-tracking",
+    "name": "Hospital Database Tracking System",
+    "category": {
+      "en": "Databases",
+      "pt": "Bases de dados"
+    },
+    "description": {
+      "en": "Academic database project reference; details to be verified.",
+      "pt": "Referência de projecto académico de bases de dados; detalhes a confirmar."
+    },
+    "details": {
+      "en": "Academic database project reference; details to be verified.",
+      "pt": "Referência de projecto académico de bases de dados; detalhes a confirmar."
+    },
+    "technologies": [],
+    "image": "assets/images/projects/hospital-tracking.svg",
+    "status": "draft",
+    "date": "",
+    "github": "",
+    "demo": "",
+    "team": null,
+    "featured": false,
+    "published": false,
+    "problem": null,
+    "solution": null,
+    "contribution": null,
+    "features": [],
+    "challenges": [],
+    "lessons": [],
+    "future": []
+  },
+  {
+    "id": "java-applications",
+    "name": "Java Applications",
+    "category": {
+      "en": "Academic Projects",
+      "pt": "Projectos académicos"
+    },
+    "description": {
+      "en": "A collection placeholder for Java work.",
+      "pt": "Espaço reservado para trabalhos em Java."
+    },
+    "details": {
+      "en": "A collection placeholder for Java work.",
+      "pt": "Espaço reservado para trabalhos em Java."
+    },
+    "technologies": [],
+    "image": "assets/images/projects/java-applications.svg",
+    "status": "draft",
+    "date": "",
+    "github": "",
+    "demo": "",
+    "team": null,
+    "featured": false,
+    "published": false,
+    "problem": null,
+    "solution": null,
+    "contribution": null,
+    "features": [],
+    "challenges": [],
+    "lessons": [],
+    "future": []
+  },
+  {
+    "id": "personal-website",
+    "name": "Personal Brand Website",
+    "category": {
+      "en": "Web Development",
+      "pt": "Desenvolvimento web"
+    },
+    "description": {
+      "en": "This website: a bilingual static portfolio with interactive tools.",
+      "pt": "Este website: portefólio estático bilingue com ferramentas interactivas."
+    },
+    "details": {
+      "en": "This website: a bilingual static portfolio with interactive tools.",
+      "pt": "Este website: portefólio estático bilingue com ferramentas interactivas."
+    },
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "JSON"
+    ],
+    "image": "assets/images/projects/personal-website.svg",
+    "status": "prototype",
+    "date": "",
+    "github": "",
+    "demo": "",
+    "team": null,
+    "featured": false,
+    "published": true,
+    "problem": {
+      "en": "Create a central professional presence.",
+      "pt": "Criar uma presença profissional central."
+    },
+    "solution": {
+      "en": "Static bilingual website with modular content and interactive labs.",
+      "pt": "Website estático bilingue com conteúdo modular e laboratório interactivo."
+    },
+    "contribution": {
+      "en": "Initial source generated with ChatGPT; personal review and customization pending.",
+      "pt": "Código inicial gerado com ChatGPT; revisão e personalização pessoal pendentes."
+    },
+    "features": [
+      {
+        "en": "Theme and language preferences",
+        "pt": "Preferências de tema e idioma"
+      },
+      {
+        "en": "Project and article filters",
+        "pt": "Filtros de projectos e artigos"
+      },
+      {
+        "en": "Interactive educational tools",
+        "pt": "Ferramentas educativas interactivas"
+      }
+    ],
+    "challenges": [],
+    "lessons": [],
+    "future": [],
+    "publicPath": "project-personal-website.html"
+  },
+  {
+    "id": "android-security",
+    "name": "Android Security Project",
+    "category": {
+      "en": "Mobile Development",
+      "pt": "Desenvolvimento mobile"
+    },
+    "description": {
+      "en": "Native Android security project in Kotlin; scope, individual contribution and implementation stage to be confirmed.",
+      "pt": "Projecto de segurança Android nativo em Kotlin; âmbito, contribuição individual e estado de implementação por confirmar."
+    },
+    "details": {
+      "en": "Native Android security project in Kotlin; scope, individual contribution and implementation stage to be confirmed.",
+      "pt": "Projecto de segurança Android nativo em Kotlin; âmbito, contribuição individual e estado de implementação por confirmar."
+    },
+    "technologies": [
+      "Kotlin",
+      "Android"
+    ],
+    "image": "assets/images/placeholders/project.svg",
+    "imageAlt": {
+      "en": "Project illustration placeholder",
+      "pt": "Placeholder de ilustração do projecto"
+    },
+    "status": "draft",
+    "date": "",
+    "github": "",
+    "demo": "",
+    "team": null,
+    "featured": false,
+    "published": false,
+    "problem": null,
+    "solution": null,
+    "contribution": null,
+    "features": [],
+    "challenges": [],
+    "lessons": [],
+    "future": []
+  },
+  {
+    "id": "tuktuk-cash",
+    "name": "Tuk-tuk Cash Management",
+    "category": {
+      "en": "Product Concepts",
+      "pt": "Conceitos de produtos"
+    },
+    "description": {
+      "en": "Cash management system for tuk-tuk operations; implementation status to be confirmed.",
+      "pt": "Sistema de gestão de caixa para operações de tuk-tuk; estado de implementação por confirmar."
+    },
+    "details": {
+      "en": "Cash management system for tuk-tuk operations; implementation status to be confirmed.",
+      "pt": "Sistema de gestão de caixa para operações de tuk-tuk; estado de implementação por confirmar."
+    },
+    "technologies": [],
+    "image": "assets/images/placeholders/project.svg",
+    "imageAlt": {
+      "en": "Project illustration placeholder",
+      "pt": "Placeholder de ilustração do projecto"
+    },
+    "status": "draft",
+    "date": "",
+    "github": "",
+    "demo": "",
+    "team": null,
+    "featured": false,
+    "published": false,
+    "problem": null,
+    "solution": null,
+    "contribution": null,
+    "features": [],
+    "challenges": [],
+    "lessons": [],
+    "future": []
+  },
+  {
+    "id": "website-builder",
+    "name": "Website Builder",
+    "category": {
+      "en": "Product Concepts",
+      "pt": "Conceitos de produtos"
+    },
+    "description": {
+      "en": "Concept for a website creation platform; scope and implementation status to be confirmed.",
+      "pt": "Conceito de plataforma de criação de websites; âmbito e estado de implementação por confirmar."
+    },
+    "details": {
+      "en": "Concept for a website creation platform; scope and implementation status to be confirmed.",
+      "pt": "Conceito de plataforma de criação de websites; âmbito e estado de implementação por confirmar."
+    },
+    "technologies": [],
+    "image": "assets/images/placeholders/project.svg",
+    "imageAlt": {
+      "en": "Project illustration placeholder",
+      "pt": "Placeholder de ilustração do projecto"
+    },
+    "status": "draft",
+    "date": "",
+    "github": "",
+    "demo": "",
+    "team": null,
+    "featured": false,
+    "published": false,
+    "problem": null,
+    "solution": null,
+    "contribution": null,
+    "features": [],
+    "challenges": [],
+    "lessons": [],
+    "future": []
+  },
+  {
+    "id": "affiliate-commerce",
+    "name": "Affiliate E-commerce",
+    "category": {
+      "en": "Product Concepts",
+      "pt": "Conceitos de produtos"
+    },
+    "description": {
+      "en": "Digital commerce concept involving affiliate sales; implementation status to be confirmed.",
+      "pt": "Conceito de comércio digital com vendas por afiliados; estado de implementação por confirmar."
+    },
+    "details": {
+      "en": "Digital commerce concept involving affiliate sales; implementation status to be confirmed.",
+      "pt": "Conceito de comércio digital com vendas por afiliados; estado de implementação por confirmar."
+    },
+    "technologies": [],
+    "image": "assets/images/placeholders/project.svg",
+    "imageAlt": {
+      "en": "Project illustration placeholder",
+      "pt": "Placeholder de ilustração do projecto"
+    },
+    "status": "draft",
+    "date": "",
+    "github": "",
+    "demo": "",
+    "team": null,
+    "featured": false,
+    "published": false,
+    "problem": null,
+    "solution": null,
+    "contribution": null,
+    "features": [],
+    "challenges": [],
+    "lessons": [],
+    "future": []
+  },
+  {
+    "id": "offline-learning",
+    "name": "Offline Learning Materials",
+    "category": {
+      "en": "Educational Technology",
+      "pt": "Tecnologia educativa"
+    },
+    "description": {
+      "en": "HTML learning materials in Portuguese for computing and numerical subjects; authorship, content and links to be reviewed.",
+      "pt": "Materiais HTML de aprendizagem offline em português para disciplinas de informática e métodos numéricos; autoria, conteúdos e links por rever."
+    },
+    "details": {
+      "en": "HTML learning materials in Portuguese for computing and numerical subjects; authorship, content and links to be reviewed.",
+      "pt": "Materiais HTML de aprendizagem offline em português para disciplinas de informática e métodos numéricos; autoria, conteúdos e links por rever."
+    },
+    "technologies": [
+      "HTML"
+    ],
+    "image": "assets/images/placeholders/project.svg",
+    "imageAlt": {
+      "en": "Project illustration placeholder",
+      "pt": "Placeholder de ilustração do projecto"
+    },
+    "status": "draft",
+    "date": "",
+    "github": "",
+    "demo": "",
+    "team": null,
+    "featured": false,
+    "published": false,
+    "problem": null,
+    "solution": null,
+    "contribution": null,
+    "features": [],
+    "challenges": [],
+    "lessons": [],
+    "future": []
+  }
+]

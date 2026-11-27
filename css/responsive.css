@@ -1,0 +1,190 @@
+@media(max-width:1000px) {
+  .wrap,.nav-wrap,.page-heading {
+    width: calc(100% - 48px);
+  }
+  .mobile-toggle {
+    display: inline-flex!important;
+  }
+  nav {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    padding: 1rem 24px 1.5rem;
+    border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    flex-direction: column;
+    align-items: stretch;
+    gap: .2rem;
+    max-height: calc(100dvh - 76px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  nav.open {
+    display: flex;
+  }
+  nav a {
+    padding: .65rem .4rem;
+  }
+  nav a[aria-current]::after {
+    left: .4rem;
+    right: auto;
+    width: 35px;
+  }
+  .hero {
+    gap: 2rem;
+  }
+  .cards {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .contact-grid {
+    gap: 2rem;
+  }
+}
+
+@media(max-width:680px) {
+  .wrap,.nav-wrap,.page-heading {
+    width: calc(100% - 32px);
+  }
+  .nav-wrap {
+    min-height: 65px;
+  }
+  nav {
+    top: 65px;
+    max-height: calc(100dvh - 65px);
+    padding-inline: 16px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    padding-block: 42px 32px;
+    gap: 2rem;
+  }
+  .hero-intro {
+    margin-top: 1.4rem;
+  }
+  .hero-visual {
+    max-width: 420px;
+    width: 100%;
+    justify-self: center;
+  }
+  .hero h1 {
+    font-size: clamp(3rem,11vw,5rem);
+  }
+  .pillars {
+    grid-template-columns: 1fr;
+    margin-bottom: 40px;
+  }
+  .pillar,.pillar+.pillar {
+    border-left: 0;
+    padding: 1.1rem 0;
+  }
+  .pillar+.pillar {
+    border-top: 1px solid var(--line);
+  }
+  .section {
+    padding-block: 46px;
+  }
+  .section-head {
+    align-items: start;
+    flex-direction: column;
+    gap: .5rem;
+    margin-bottom: 1.4rem;
+  }
+  .split,.lab-grid,.resume-layout,.contact-grid,.footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+  }
+  .cards,.skill-grid {
+    grid-template-columns: 1fr;
+  }
+  .article-row {
+    grid-template-columns: 76px minmax(0,1fr);
+    gap: .7rem;
+  }
+  .article-row .text-link {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .article-row h3 {
+    font-size: 1.1rem;
+  }
+  .filter-bar {
+    grid-template-columns: 1fr;
+  }
+  .page-heading {
+    padding: 45px 0 28px;
+  }
+  .page-heading p {
+    font-size: 1rem;
+  }
+  .footer-bottom {
+    flex-direction: column;
+  }
+  .site-footer {
+    margin-top: 45px;
+  }
+  .timeline-item {
+    grid-template-columns: 55px 1fr;
+  }
+  .detail {
+    padding-top: 35px;
+  }
+  .about-intro {
+    padding-bottom: 40px;
+  }
+  .about-portrait {
+    max-height: 350px;
+  }
+  .lab-grid {
+    margin-bottom: 40px;
+  }
+  .tool-input select {
+    width: 105px;
+  }
+  .footer-grid {
+    gap: 1.7rem;
+  }
+}
+
+@media print {
+  body[data-page=resume] {
+    background: #fff;
+    color: #000;
+    font-size: 10pt;
+  }
+  body[data-page=resume] .site-header,body[data-page=resume] .site-footer,body[data-page=resume] .page-heading,body[data-page=resume] .button,body[data-page=resume] .text-link,body[data-page=resume] #cv-unavailable {
+    display: none!important;
+  }
+  body[data-page=resume] .wrap {
+    width: 100%;
+  }
+  body[data-page=resume] .resume-layout {
+    display: block;
+  }
+  body[data-page=resume] .resume-sidebar,body[data-page=resume] .skill-item {
+    background: white;
+    border: 0;
+    padding: 0;
+  }
+  body[data-page=resume] .resume-sidebar {
+    margin-bottom: 1rem;
+  }
+  body[data-page=resume] p,body[data-page=resume] .tag,body[data-page=resume] .mono {
+    color: #222;
+  }
+  body[data-page=resume] .skill-item {
+    break-inside: avoid;
+  }
+  body[data-page=resume] .skill-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+/* Prevent long words and content from forcing a horizontal scroll. */
+.detail, .card-body, .resume-layout > *, .contact-grid > *, .split > * { min-width: 0; overflow-wrap: anywhere; }
+@media(max-width:360px) { .nav-wrap { gap: .35rem; } .nav-actions { gap: .25rem; } .nav-actions button { min-width: 32px; } }
+@media print { body[data-page=resume] { --text: #000; --muted: #222; --accent: #163b82; --surface: #fff; --bg: #fff; --line: #ccc; } }

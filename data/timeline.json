@@ -1,0 +1,154 @@
+[
+  {
+    "date": "2020",
+    "title": {
+      "en": "Early entrepreneurship",
+      "pt": "Primeiros passos no empreendedorismo"
+    },
+    "description": {
+      "en": "In ninth grade, a friend and I started exploring ideas, building things and learning about sales.",
+      "pt": "Na 9.ª classe, eu e um amigo começámos a explorar ideias, desenvolver coisas e aprender sobre vendas."
+    },
+    "image": "assets/images/profile/school-2020.webp",
+    "caption": "school2020",
+    "imageWidth": 1079,
+    "imageHeight": 806
+  },
+  {
+    "date": "2023-12-19",
+    "title": {
+      "en": "A visit to my friend’s place of study",
+      "pt": "Visita ao local de estudos do meu amigo"
+    },
+    "description": {
+      "en": "On 19 December 2023, I visited the place where my friend was studying.",
+      "pt": "A 19 de Dezembro de 2023, visitei o local onde o meu amigo estudava."
+    },
+    "image": "assets/images/memories/visit-2023.webp",
+    "caption": "visit2023",
+    "imageWidth": 720,
+    "imageHeight": 960,
+    "related": "about.html#memories",
+    "relatedLabel": "openMemories"
+  },
+  {
+    "date": "2025",
+    "title": {
+      "en": "Computer Engineering",
+      "pt": "Engenharia Informática"
+    },
+    "description": {
+      "en": "Entered Eduardo Mondlane University to study Computer Engineering.",
+      "pt": "Ingresso na Universidade Eduardo Mondlane para estudar Engenharia Informática."
+    }
+  },
+  {
+    "date": "2025",
+    "title": {
+      "en": "FACIM — learning through mentorship",
+      "pt": "FACIM — aprendizagem e mentoria"
+    },
+    "description": {
+      "en": "We accompanied an engineer, a former UEM student, who wanted to present his machine at the fair. We took the opportunity to learn from him and discover other projects.",
+      "pt": "Acompanhámos um engenheiro, antigo estudante da UEM, que pretendia apresentar a sua máquina na feira. Aproveitámos para receber a sua mentoria e conhecer outros projectos."
+    },
+    "image": "assets/images/memories/facim-stand.webp",
+    "caption": "facim2025",
+    "imageWidth": 1440,
+    "imageHeight": 959,
+    "related": "about.html#memories",
+    "relatedLabel": "openMemories"
+  },
+  {
+    "date": "2026",
+    "title": {
+      "en": "Building Django applications",
+      "pt": "Desenvolvimento de aplicações Django"
+    },
+    "description": {
+      "en": "Started two individual Django projects: water management for real clients and an online reasoning assessment platform.",
+      "pt": "Iniciei dois projectos individuais em Django: gestão de água para clientes reais e uma plataforma de avaliação de raciocínio online."
+    },
+    "image": "assets/images/projects/water-management.svg",
+    "caption": "projectArt",
+    "related": "projects.html",
+    "relatedLabel": "openProjects"
+  },
+  {
+    "date": "2026",
+    "title": {
+      "en": "Product development and beta feedback",
+      "pt": "Desenvolvimento de produtos e feedback beta"
+    },
+    "description": {
+      "en": "Conducted tests with real participants to collect data for score normalisation in Sistema QI.",
+      "pt": "Realizei testes com participantes reais para recolher dados de normalização dos resultados do Sistema QI."
+    },
+    "image": "assets/images/projects/sistema-qi.svg",
+    "caption": "projectArt",
+    "related": "projects.html",
+    "relatedLabel": "openProjects"
+  },
+  {
+    "date": "2026-10-30",
+    "title": {
+      "en": "TVM — Multimedia Systems",
+      "pt": "TVM — Sistemas de Multimédia"
+    },
+    "description": {
+      "en": "Academic visit to Televisão de Moçambique as part of the Multimedia Systems course.",
+      "pt": "Visita académica à Televisão de Moçambique, no âmbito da cadeira de Sistemas de Multimédia."
+    },
+    "image": "assets/images/memories/tvm-studio-group.webp",
+    "caption": "tvm2026",
+    "imageWidth": 1440,
+    "imageHeight": 1080,
+    "related": "about.html#memories",
+    "relatedLabel": "openMemories"
+  },
+  {
+    "date": "2026",
+    "title": {
+      "en": "Behind the scenes of Sistema QI",
+      "pt": "Bastidores do Sistema QI"
+    },
+    "description": {
+      "en": "A glimpse of my development process in the editor and terminal while building Sistema QI.",
+      "pt": "Um registo do meu processo de desenvolvimento no editor e no terminal enquanto criava o Sistema QI."
+    },
+    "image": "assets/images/memories/qi-development.webp",
+    "caption": "qiDevelopment",
+    "imageWidth": 1440,
+    "imageHeight": 1080,
+    "related": "about.html#memories",
+    "relatedLabel": "openMemories"
+  },
+  {
+    "date": "2026-11-14–15",
+    "title": {
+      "en": "NASA Space Apps Challenge",
+      "pt": "NASA Space Apps Challenge"
+    },
+    "description": {
+      "en": "Collaborated with a team to develop a space mission design game.",
+      "pt": "Colaborei com uma equipa no desenvolvimento de um jogo de concepção de missões espaciais."
+    },
+    "image": "assets/images/profile/nasa-certificate.webp",
+    "caption": "certificate",
+    "related": "assets/documents/nasa-space-apps-2026.pdf",
+    "relatedLabel": "openCertificate"
+  },
+  {
+    "date": "2026",
+    "title": {
+      "en": "Personal brand",
+      "pt": "Marca pessoal"
+    },
+    "description": {
+      "en": "Completing my second year of Computer Engineering and building my professional presence.",
+      "pt": "A finalizar o segundo ano de Engenharia Informática e a construir a minha presença profissional."
+    },
+    "image": "assets/images/profile/portrait-real.webp",
+    "caption": "portrait"
+  }
+]

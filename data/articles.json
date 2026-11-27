@@ -1,0 +1,216 @@
+[
+  {
+    "id": "mysql-vs-mongodb",
+    "title": {
+      "en": "MySQL vs MongoDB",
+      "pt": "MySQL vs MongoDB"
+    },
+    "category": {
+      "en": "Databases",
+      "pt": "Bases de dados"
+    },
+    "description": {
+      "en": "MySQL organizes data into relational tables. MongoDB stores documents in collections. Both can support structured applications, but their data models differ.",
+      "pt": "MySQL organiza dados em tabelas relacionais. MongoDB guarda documentos em colecções. Ambos podem suportar aplicações estruturadas, mas os modelos de dados diferem."
+    },
+    "date": "",
+    "published": false,
+    "featured": true,
+    "image": "assets/images/journal/mysql-vs-mongodb.svg",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": {
+          "en": "MySQL organizes data into relational tables. MongoDB stores documents in collections. Both can support structured applications, but their data models differ.",
+          "pt": "MySQL organiza dados em tabelas relacionais. MongoDB guarda documentos em colecções. Ambos podem suportar aplicações estruturadas, mas os modelos de dados diferem."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "en": "Next steps",
+          "pt": "Próximos passos"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "en": "Expand this draft with references, examples and a personal review before publishing.",
+          "pt": "Expandir este rascunho com referências, exemplos e revisão pessoal antes de publicar."
+        }
+      }
+    ]
+  },
+  {
+    "id": "engineering-journey",
+    "title": {
+      "en": "My journey into Computer Engineering",
+      "pt": "O meu percurso em Engenharia Informática"
+    },
+    "category": {
+      "en": "Engineering Journey",
+      "pt": "Percurso académico"
+    },
+    "description": {
+      "en": "Draft outline: describe the motivation for studying engineering, practical coursework and future goals. Add personal examples before publication.",
+      "pt": "Esboço: descrever a motivação para estudar engenharia, trabalhos práticos e objectivos futuros. Adicionar exemplos pessoais antes de publicar."
+    },
+    "date": "",
+    "published": false,
+    "featured": true,
+    "image": "assets/images/journal/engineering-journey.svg",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": {
+          "en": "Draft outline: describe the motivation for studying engineering, practical coursework and future goals. Add personal examples before publication.",
+          "pt": "Esboço: descrever a motivação para estudar engenharia, trabalhos práticos e objectivos futuros. Adicionar exemplos pessoais antes de publicar."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "en": "Next steps",
+          "pt": "Próximos passos"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "en": "Expand this draft with references, examples and a personal review before publishing.",
+          "pt": "Expandir este rascunho com referências, exemplos e revisão pessoal antes de publicar."
+        }
+      }
+    ]
+  },
+  {
+    "id": "first-web-app",
+    "title": {
+      "en": "Building a first web application",
+      "pt": "Criar uma primeira aplicação web"
+    },
+    "category": {
+      "en": "Web Development",
+      "pt": "Desenvolvimento web"
+    },
+    "description": {
+      "en": "HTML defines structure, CSS controls presentation, and JavaScript provides interaction. Start with a small working feature and improve it iteratively.",
+      "pt": "HTML define a estrutura, CSS controla a apresentação e JavaScript permite interacção. Começa com uma funcionalidade simples e melhora-a iterativamente."
+    },
+    "date": "",
+    "published": false,
+    "featured": true,
+    "image": "assets/images/journal/first-web-app.svg",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": {
+          "en": "HTML defines structure, CSS controls presentation, and JavaScript provides interaction. Start with a small working feature and improve it iteratively.",
+          "pt": "HTML define a estrutura, CSS controla a apresentação e JavaScript permite interacção. Começa com uma funcionalidade simples e melhora-a iterativamente."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "en": "Next steps",
+          "pt": "Próximos passos"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "en": "Expand this draft with references, examples and a personal review before publishing.",
+          "pt": "Expandir este rascunho com referências, exemplos e revisão pessoal antes de publicar."
+        }
+      }
+    ]
+  },
+  {
+    "id": "data-structures",
+    "title": {
+      "en": "Understanding data structures",
+      "pt": "Compreender estruturas de dados"
+    },
+    "category": {
+      "en": "Programming",
+      "pt": "Programação"
+    },
+    "description": {
+      "en": "A stack follows last in, first out. A queue follows first in, first out. Try the visualizer in SB Labs to observe the difference.",
+      "pt": "Uma pilha segue o princípio último a entrar, primeiro a sair. Uma fila segue primeiro a entrar, primeiro a sair. Experimenta o visualizador no SB Labs."
+    },
+    "date": "",
+    "published": false,
+    "featured": false,
+    "image": "assets/images/journal/data-structures.svg",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": {
+          "en": "A stack follows last in, first out. A queue follows first in, first out. Try the visualizer in SB Labs to observe the difference.",
+          "pt": "Uma pilha segue o princípio último a entrar, primeiro a sair. Uma fila segue primeiro a entrar, primeiro a sair. Experimenta o visualizador no SB Labs."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "en": "Next steps",
+          "pt": "Próximos passos"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "en": "Expand this draft with references, examples and a personal review before publishing.",
+          "pt": "Expandir este rascunho com referências, exemplos e revisão pessoal antes de publicar."
+        }
+      },
+      {
+        "type": "code",
+        "text": "const stack = [];\nstack.push(\"A\");\nstack.pop();"
+      }
+    ]
+  },
+  {
+    "id": "digital-products",
+    "title": {
+      "en": "Turning ideas into digital products",
+      "pt": "Transformar ideias em produtos digitais"
+    },
+    "category": {
+      "en": "Entrepreneurship",
+      "pt": "Empreendedorismo"
+    },
+    "description": {
+      "en": "A product begins with a problem. Identify the intended user, test a small solution and refine it based on feedback.",
+      "pt": "Um produto começa com um problema. Identifica o utilizador, testa uma solução pequena e melhora-a com base no feedback."
+    },
+    "date": "",
+    "published": false,
+    "featured": false,
+    "image": "assets/images/journal/digital-products.svg",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": {
+          "en": "A product begins with a problem. Identify the intended user, test a small solution and refine it based on feedback.",
+          "pt": "Um produto começa com um problema. Identifica o utilizador, testa uma solução pequena e melhora-a com base no feedback."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "en": "Next steps",
+          "pt": "Próximos passos"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "en": "Expand this draft with references, examples and a personal review before publishing.",
+          "pt": "Expandir este rascunho com referências, exemplos e revisão pessoal antes de publicar."
+        }
+      }
+    ]
+  }
+]

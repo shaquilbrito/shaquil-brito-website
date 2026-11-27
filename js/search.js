@@ -1,0 +1,7 @@
+import { $, el, normalize } from './utils.js?v=1.9.1';
+export function initListing(items, renderer, i18n, project = false) { const root = $('#listing'); if (!root)
+    return () => { }; const search = $('#search'), category = $('#category'), tech = $('#technology'); const { t, local } = i18n; function options(select, values) { if (!select)
+    return; const old = select.value; select.replaceChildren(new Option(t('all'), '')); for (const [value, label] of values)
+    select.add(new Option(label, value)); select.value = [...select.options].some(o => o.value === old) ? old : ''; } function render() { const query = normalize(search.value); const results = items.filter(p => { const text = normalize([project ? p.name : local(p.title), local(p.description), local(p.category), ...(p.technologies || [])].join(' ')); return text.includes(query) && (!category.value || p.category.en === category.value) && (!tech?.value || p.technologies.includes(tech.value)); }); root.replaceChildren(...results.map(x => renderer(x, i18n))); if (!results.length)
+    root.append(el('p', 'empty', t('empty'))); $('#result-count').textContent = t('results', { n: results.length }); } function refresh() { options(category, [...new Map(items.map(p => [p.category.en, local(p.category)]))]); if (tech)
+    options(tech, [...new Set(items.flatMap(p => p.technologies))].sort().map(x => [x, x])); render(); } search.addEventListener('input', render); category.addEventListener('change', render); tech?.addEventListener('change', render); refresh(); return refresh; }

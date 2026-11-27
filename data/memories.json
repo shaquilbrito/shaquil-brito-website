@@ -1,0 +1,206 @@
+[
+  {
+    "id": "visit-2023",
+    "group": "visit",
+    "date": "19/12/2023",
+    "title": {
+      "en": "Visiting my friend’s place of study",
+      "pt": "Visita ao local de estudos do meu amigo"
+    },
+    "caption": {
+      "en": "Wearing protective clothing during the visit.",
+      "pt": "Com equipamento de protecção durante a visita."
+    },
+    "image": "assets/images/memories/visit-2023.webp",
+    "thumb": "assets/images/memories/visit-2023-thumb.webp",
+    "width": 720,
+    "height": 960
+  },
+  {
+    "id": "facim-preparation",
+    "group": "facim",
+    "date": "2025",
+    "title": {
+      "en": "Alongside the machine",
+      "pt": "Junto da máquina"
+    },
+    "caption": {
+      "en": "A group photograph with the machine shown at FACIM.",
+      "pt": "Fotografia de grupo junto da máquina apresentada na FACIM."
+    },
+    "image": "assets/images/memories/facim-preparation.webp",
+    "thumb": "assets/images/memories/facim-preparation-thumb.webp",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "facim-stand",
+    "group": "facim",
+    "date": "2025",
+    "title": {
+      "en": "At the university stand",
+      "pt": "No stand da universidade"
+    },
+    "caption": {
+      "en": "A group photograph at the UEM stand.",
+      "pt": "Fotografia de grupo no stand da UEM."
+    },
+    "image": "assets/images/memories/facim-stand.webp",
+    "thumb": "assets/images/memories/facim-stand-thumb.webp",
+    "width": 1440,
+    "height": 959
+  },
+  {
+    "id": "facim-machine",
+    "group": "facim",
+    "date": "2025",
+    "title": {
+      "en": "Exploring the exhibition",
+      "pt": "A explorar a feira"
+    },
+    "caption": {
+      "en": "The machine and other exhibition stands.",
+      "pt": "A máquina e outros stands da feira."
+    },
+    "image": "assets/images/memories/facim-machine.webp",
+    "thumb": "assets/images/memories/facim-machine-thumb.webp",
+    "width": 1440,
+    "height": 959
+  },
+  {
+    "id": "tvm-building",
+    "group": "tvm",
+    "date": "30/10/2026",
+    "title": {
+      "en": "Outside TVM",
+      "pt": "No exterior da TVM"
+    },
+    "caption": {
+      "en": "Academic visit for Multimedia Systems.",
+      "pt": "Visita académica no âmbito de Sistemas de Multimédia."
+    },
+    "image": "assets/images/memories/tvm-building.webp",
+    "thumb": "assets/images/memories/tvm-building-thumb.webp",
+    "width": 1080,
+    "height": 1440
+  },
+  {
+    "id": "tvm-sign",
+    "group": "tvm",
+    "date": "30/10/2026",
+    "title": {
+      "en": "At TVM",
+      "pt": "Na TVM"
+    },
+    "caption": {
+      "en": "A moment from the visit to Televisão de Moçambique.",
+      "pt": "Um momento da visita à Televisão de Moçambique."
+    },
+    "image": "assets/images/memories/tvm-sign.webp",
+    "thumb": "assets/images/memories/tvm-sign-thumb.webp",
+    "width": 1080,
+    "height": 1440
+  },
+  {
+    "id": "tvm-studio-group",
+    "group": "tvm",
+    "date": "30/10/2026",
+    "title": {
+      "en": "Inside the studio",
+      "pt": "No interior do estúdio"
+    },
+    "caption": {
+      "en": "Group photograph at the Jornal da Tarde studio.",
+      "pt": "Fotografia de grupo no estúdio do Jornal da Tarde."
+    },
+    "image": "assets/images/memories/tvm-studio-group.webp",
+    "thumb": "assets/images/memories/tvm-studio-group-thumb.webp",
+    "width": 1440,
+    "height": 1080
+  },
+  {
+    "id": "tvm-group",
+    "group": "tvm",
+    "date": "30/10/2026",
+    "title": {
+      "en": "With the group",
+      "pt": "Com o grupo"
+    },
+    "caption": {
+      "en": "Group photograph outside TVM during the academic visit.",
+      "pt": "Fotografia de grupo no exterior da TVM durante a visita académica."
+    },
+    "image": "assets/images/memories/tvm-group.webp",
+    "thumb": "assets/images/memories/tvm-group-thumb.webp",
+    "width": 1440,
+    "height": 1080
+  },
+  {
+    "id": "tvm-desk",
+    "group": "tvm",
+    "date": "30/10/2026",
+    "title": {
+      "en": "Jornal da Tarde studio",
+      "pt": "Estúdio do Jornal da Tarde"
+    },
+    "caption": {
+      "en": "A photograph at the news desk, during the visit.",
+      "pt": "Fotografia na bancada do jornal, durante a visita."
+    },
+    "image": "assets/images/memories/tvm-desk.webp",
+    "thumb": "assets/images/memories/tvm-desk-thumb.webp",
+    "width": 1080,
+    "height": 1440
+  },
+  {
+    "id": "qi-development",
+    "group": "work",
+    "date": "2026",
+    "title": {
+      "en": "Building Sistema QI",
+      "pt": "A desenvolver o Sistema QI"
+    },
+    "caption": {
+      "en": "A real development photograph showing the editor and terminal. Code is obscured to protect the private repository.",
+      "pt": "Fotografia real de desenvolvimento, com editor e terminal. O código está desfocado para proteger o repositório privado."
+    },
+    "image": "assets/images/memories/qi-development.webp",
+    "thumb": "assets/images/memories/qi-development-thumb.webp",
+    "width": 1440,
+    "height": 1080
+  },
+  {
+    "id": "workspace-2026",
+    "group": "work",
+    "date": "",
+    "title": {
+      "en": "At the computer",
+      "pt": "Ao computador"
+    },
+    "caption": {
+      "en": "A moment at a computer workstation.",
+      "pt": "Um momento num posto de trabalho informático."
+    },
+    "image": "assets/images/memories/workspace-2026.webp",
+    "thumb": "assets/images/memories/workspace-2026-thumb.webp",
+    "width": 1080,
+    "height": 1440
+  },
+  {
+    "id": "personal-portrait",
+    "group": "portrait",
+    "date": "",
+    "title": {
+      "en": "Portrait",
+      "pt": "Retrato"
+    },
+    "caption": {
+      "en": "Personal portrait supplied for the portfolio.",
+      "pt": "Retrato pessoal fornecido para o portefólio."
+    },
+    "image": "assets/images/memories/personal-portrait.webp",
+    "thumb": "assets/images/memories/personal-portrait-thumb.webp",
+    "width": 1024,
+    "height": 1029
+  }
+]

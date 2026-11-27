@@ -1,0 +1,382 @@
+[
+  {
+    "category": {
+      "en": "Programming & web foundations",
+      "pt": "Programação e fundamentos web"
+    },
+    "status": "practical",
+    "items": [
+      "Python",
+      "Java",
+      "SQL",
+      "HTML",
+      "CSS",
+      {
+        "en": "Object-oriented Java",
+        "pt": "Java orientado a objectos"
+      }
+    ]
+  },
+  {
+    "category": {
+      "en": "Backend & web applications",
+      "pt": "Backend e aplicações web"
+    },
+    "status": "practical",
+    "items": [
+      "Django",
+      "CRUD",
+      {
+        "en": "Authentication & authorisation",
+        "pt": "Autenticação e autorização"
+      },
+      {
+        "en": "User permissions",
+        "pt": "Permissões de utilizadores"
+      },
+      {
+        "en": "Forms & administration",
+        "pt": "Formulários e administração"
+      },
+      {
+        "en": "Session management",
+        "pt": "Gestão de sessões"
+      },
+      {
+        "en": "API exploration",
+        "pt": "Exploração de APIs"
+      },
+      {
+        "en": "Payment simulation",
+        "pt": "Simulação de pagamentos"
+      },
+      {
+        "en": "Server-side validation and timing",
+        "pt": "Validação e controlo de tempo no servidor"
+      }
+    ]
+  },
+  {
+    "category": {
+      "en": "Databases",
+      "pt": "Bases de dados"
+    },
+    "status": "practical",
+    "items": [
+      "MySQL",
+      "SQLite",
+      {
+        "en": "Data modelling",
+        "pt": "Modelação de dados"
+      },
+      {
+        "en": "Table relationships",
+        "pt": "Relacionamentos entre tabelas"
+      },
+      {
+        "en": "SQL queries",
+        "pt": "Consultas SQL"
+      },
+      {
+        "en": "Entity–relationship modelling",
+        "pt": "Modelação entidade–relacionamento"
+      }
+    ]
+  },
+  {
+    "category": {
+      "en": "Linux & development environments",
+      "pt": "Linux e ambientes de desenvolvimento"
+    },
+    "status": "practical",
+    "items": [
+      "CachyOS",
+      "Arch Linux",
+      "Ubuntu",
+      "Windows",
+      {
+        "en": "Command line",
+        "pt": "Linha de comandos"
+      },
+      {
+        "en": "Package management",
+        "pt": "Gestão de pacotes"
+      },
+      {
+        "en": "Python virtual environments",
+        "pt": "Ambientes virtuais Python"
+      },
+      {
+        "en": "Troubleshooting",
+        "pt": "Resolução de problemas técnicos"
+      }
+    ]
+  },
+  {
+    "category": {
+      "en": "Tools & version control",
+      "pt": "Ferramentas e controlo de versões"
+    },
+    "status": "practical",
+    "items": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "PythonAnywhere"
+    ]
+  },
+  {
+    "category": {
+      "en": "Software development process",
+      "pt": "Processo de desenvolvimento de software"
+    },
+    "status": "practical",
+    "items": [
+      {
+        "en": "Requirements analysis",
+        "pt": "Análise de requisitos"
+      },
+      {
+        "en": "System planning",
+        "pt": "Planeamento de sistemas"
+      },
+      {
+        "en": "Testing and debugging",
+        "pt": "Testes e depuração"
+      },
+      {
+        "en": "Maintenance and improvement",
+        "pt": "Manutenção e melhoria"
+      },
+      {
+        "en": "Iterative development",
+        "pt": "Desenvolvimento iterativo"
+      },
+      {
+        "en": "User beta feedback",
+        "pt": "Feedback de utilizadores em beta"
+      }
+    ]
+  },
+  {
+    "category": {
+      "en": "Algorithms & software engineering",
+      "pt": "Algoritmos e engenharia de software"
+    },
+    "status": "academic",
+    "items": [
+      "Java",
+      "C++",
+      "UML",
+      {
+        "en": "Inheritance, polymorphism and exceptions",
+        "pt": "Herança, polimorfismo e excepções"
+      },
+      {
+        "en": "Packages and object-oriented design",
+        "pt": "Pacotes e desenho orientado a objectos"
+      },
+      {
+        "en": "Data structures and algorithms",
+        "pt": "Estruturas de dados e algoritmos"
+      },
+      {
+        "en": "Big O and complexity",
+        "pt": "Big O e complexidade"
+      },
+      {
+        "en": "Dynamic programming and backtracking",
+        "pt": "Programação dinâmica e backtracking"
+      }
+    ]
+  },
+  {
+    "category": {
+      "en": "Mobile & frontend development",
+      "pt": "Desenvolvimento mobile e frontend"
+    },
+    "status": "learning",
+    "items": [
+      "JavaScript",
+      "React",
+      "Vite",
+      "Kotlin",
+      "Android",
+      {
+        "en": "Responsive interfaces",
+        "pt": "Interfaces responsivas"
+      },
+      {
+        "en": "Native Android components",
+        "pt": "Componentes Android nativos"
+      }
+    ]
+  },
+  {
+    "category": {
+      "en": "Digital entrepreneurship",
+      "pt": "Empreendedorismo digital"
+    },
+    "status": "exploring",
+    "items": [
+      {
+        "en": "E-commerce & dropshipping",
+        "pt": "Comércio electrónico e dropshipping"
+      },
+      {
+        "en": "Brand development",
+        "pt": "Desenvolvimento de marcas"
+      },
+      {
+        "en": "Business planning",
+        "pt": "Planeamento de negócios"
+      },
+      {
+        "en": "Digital marketing",
+        "pt": "Marketing digital"
+      },
+      {
+        "en": "Pricing & revenue models",
+        "pt": "Preços e modelos de receitas"
+      },
+      {
+        "en": "Payment integration concepts (M-Pesa, e-Mola)",
+        "pt": "Conceitos de integração de pagamentos (M-Pesa, e-Mola)"
+      },
+      {
+        "en": "Mobile connectivity and data affordability",
+        "pt": "Conectividade móvel e custo de dados"
+      },
+      {
+        "en": "Product validation",
+        "pt": "Validação de produtos"
+      },
+      {
+        "en": "Affiliate e-commerce",
+        "pt": "Comércio electrónico com afiliados"
+      },
+      {
+        "en": "Payment concepts (PayPal)",
+        "pt": "Conceitos de pagamentos (PayPal)"
+      }
+    ]
+  },
+  {
+    "category": {
+      "en": "Advanced database concepts",
+      "pt": "Conceitos avançados de bases de dados"
+    },
+    "status": "academic",
+    "items": [
+      "MySQL 8.0",
+      "SQL Server",
+      "MongoDB",
+      {
+        "en": "ER modelling and normalisation",
+        "pt": "Modelação ER e normalização"
+      },
+      {
+        "en": "Complex SQL queries",
+        "pt": "Consultas SQL complexas"
+      },
+      {
+        "en": "Triggers and stored procedures",
+        "pt": "Triggers e procedimentos armazenados"
+      },
+      {
+        "en": "Transactions and ACID",
+        "pt": "Transacções e ACID"
+      },
+      {
+        "en": "Locking, 2PL and deadlocks",
+        "pt": "Bloqueios, 2PL e deadlocks"
+      },
+      {
+        "en": "Recovery and denormalisation",
+        "pt": "Recuperação e desnormalização"
+      },
+      {
+        "en": "NoSQL foundations",
+        "pt": "Fundamentos de NoSQL"
+      }
+    ]
+  },
+  {
+    "category": {
+      "en": "Engineering mathematics & circuits",
+      "pt": "Matemática de engenharia e circuitos"
+    },
+    "status": "academic",
+    "items": [
+      {
+        "en": "Differential equations",
+        "pt": "Equações diferenciais"
+      },
+      {
+        "en": "Laplace and Fourier transforms",
+        "pt": "Transformadas de Laplace e Fourier"
+      },
+      {
+        "en": "Calculus, series and complex numbers",
+        "pt": "Cálculo, séries e números complexos"
+      },
+      {
+        "en": "Numerical methods",
+        "pt": "Métodos numéricos"
+      },
+      {
+        "en": "Probability and statistics",
+        "pt": "Probabilidade e estatística"
+      },
+      {
+        "en": "AC circuits: RL, RLC and phasors",
+        "pt": "Circuitos CA: RL, RLC e fasores"
+      },
+      {
+        "en": "Oscilloscope measurements and lab reports",
+        "pt": "Medições com osciloscópio e relatórios de laboratório"
+      }
+    ]
+  },
+  {
+    "category": {
+      "en": "Technical communication",
+      "pt": "Comunicação técnica"
+    },
+    "status": "practical",
+    "items": [
+      {
+        "en": "Offline HTML learning materials",
+        "pt": "Materiais de aprendizagem HTML offline"
+      },
+      {
+        "en": "Technical reports and presentations",
+        "pt": "Relatórios técnicos e apresentações"
+      },
+      {
+        "en": "Technical feedback",
+        "pt": "Feedback técnico"
+      }
+    ]
+  },
+  {
+    "category": {
+      "en": "Next learning priorities",
+      "pt": "Próximas prioridades de aprendizagem"
+    },
+    "status": "learning",
+    "items": [
+      "Spring Boot",
+      "Docker",
+      "Cloud",
+      {
+        "en": "Advanced backend and API integration",
+        "pt": "Backend avançado e integração de APIs"
+      },
+      {
+        "en": "Cybersecurity foundations",
+        "pt": "Fundamentos de segurança informática"
+      }
+    ]
+  }
+]
