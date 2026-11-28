@@ -1,4 +1,4 @@
-import { $, $$ } from './utils.js?v=1.9.1';
+import { $, $$ } from './utils.js?v=1.9.2';
 export function initNavigation() { const nav = $('#main-nav'), menu = $('#menu'); function close() { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); } menu.addEventListener('click', () => { const open = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', String(open)); }); $$('a', nav).forEach(a => a.addEventListener('click', close)); document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) {
     close();
     menu.focus();

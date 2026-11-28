@@ -1,4 +1,4 @@
-import { $, el, link, image } from './utils.js?v=1.9.1';
+import { $, el, link, image } from './utils.js?v=1.9.2';
 export function minutes(a, local) { return Math.max(1, Math.ceil(a.content.map(b => local(b.text) ?? '').join(' ').trim().split(/\s+/).filter(Boolean).length / 220)); }
 export function articleRow(a, i18n) { const { t, local } = i18n, row = el('article', 'article-row'); row.append(image(a.image, local(a.imageAlt) || t('articleAlt'))); const body = el('div'); body.append(el('div', 'mono muted', `${local(a.category)} · ${minutes(a, local)} ${t('min')}${a.date ? ' · ' + a.date : ''}${a.published ? '' : ' · ' + t('status.draft')}`), el('h3', '', local(a.title)), el('p', '', local(a.description))); row.append(body, link(a.publicPath || 'article.html?id=' + encodeURIComponent(a.id), t('read') + ' ↗')); return row; }
 export function articleDetail(articles, i18n) { const root = $('#article-detail'); if (!root)

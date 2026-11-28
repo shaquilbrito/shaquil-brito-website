@@ -1,5 +1,5 @@
 /* Maison SB — signature system. Blue remains the interaction colour. */
-:root { --signature: #80602e; --signature-gold: #d6b780; --brand-serif: Georgia, 'Times New Roman', serif; }
+:root { --signature: #705122; --signature-gold: #d6b780; --brand-serif: Georgia, 'Times New Roman', serif; }
 :root[data-theme=dark] { --signature: #d6b780; }
 .brand { flex: 0 0 auto; min-width: 0; width: 95px; letter-spacing: normal; line-height: 1; }
 .brand-art { display: block; width: 100%; }

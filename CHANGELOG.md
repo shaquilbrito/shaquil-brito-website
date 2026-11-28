@@ -1,3 +1,10 @@
+## v1.9.2 — Delivery refinements
+
+- Re-encode portrait variants and add a 360px source; refine responsive sizing.
+- Discover the main module earlier through modulepreload.
+- Strengthen selected text colours and remove layout-changing path transitions.
+- Preserve deployment, canonical generation and IndexNow.
+
 ## v1.9.1 — Performance & Responsiveness
 
 - Combine ten CSS modules into one runtime stylesheet; preserve source modules and cascade.

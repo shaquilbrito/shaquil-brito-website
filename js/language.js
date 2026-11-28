@@ -1,4 +1,4 @@
-import { $, $$, read, save } from './utils.js?v=1.9.1';
+import { $, $$, read, save } from './utils.js?v=1.9.2';
 export function createLanguage(dictionaries, defaultLanguage = 'en') {
     let lang = ['en', 'pt'].includes(read('sb-language')) ? read('sb-language') : defaultLanguage;
     if (!dictionaries[lang])

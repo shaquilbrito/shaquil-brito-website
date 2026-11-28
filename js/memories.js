@@ -1,4 +1,4 @@
-import { $, el, safeLocal } from './utils.js?v=1.9.1';
+import { $, el, safeLocal } from './utils.js?v=1.9.2';
 export const filterMemories = (items, category) => category === 'all' ? items : items.filter(item => item.group === category);
 export const adjacentMemory = (index, delta, count) => count ? (index + delta + count) % count : 0;
 export function initMemories(i18n, items) {

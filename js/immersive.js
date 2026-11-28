@@ -1,4 +1,4 @@
-import { $, $$, el, json, link, safeLocal } from './utils.js?v=1.9.1';
+import { $, $$, el, json, link, safeLocal } from './utils.js?v=1.9.2';
 
 // A small, local command interpreter. Input is never evaluated or sent anywhere.
 const commandLinks = Object.freeze({about:'about.html', projects:'projects.html', skills:'about.html#skills', philosophy:'#thinking-philosophy', poetry:'#thinking-poetry', contact:'contact.html', journey:'#journey', globe:'#globe', labs:'labs.html'});

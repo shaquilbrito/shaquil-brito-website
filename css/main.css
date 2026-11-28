@@ -8,9 +8,9 @@
   --surface: #fff;
   --surface2: #eaece8;
   --text: #101827;
-  --muted: #526071;
+  --muted: #465467;
   --line: #d4d9df;
-  --accent: #3159c6;
+  --accent: #294db4;
   --blue: #648cff;
   --nav: #f5f5f2f5;
   --dark: #101827;
@@ -836,7 +836,7 @@ input::placeholder {
 }
 
 .manifesto .accent {
-  color: #648cff;
+  color: #91aeff;
 }
 
 .lab-code {
@@ -853,7 +853,7 @@ input::placeholder {
 }
 
 .cursor {
-  color: #648cff;
+  color: #91aeff;
 }
 
 .cta {
@@ -1434,7 +1434,7 @@ input::placeholder {
 .hero {position:relative;isolation:isolate;}
 .hero-field {position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.77;mask-image:linear-gradient(90deg,transparent 2%,#000 40%,#000 88%,transparent 100%);}
 .hero-copy {position:relative;z-index:1;}
-.hero-visual {position:relative;transform-style:preserve-3d;transform:perspective(950px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .14s ease-out,box-shadow .25s;box-shadow:0 22px 65px #10182722;}
+.hero-visual {position:relative;transform-style:preserve-3d;transform:perspective(950px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .14s ease-out;box-shadow:0 22px 65px #10182722;}
 .hero-visual::after {content:'';pointer-events:none;position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #648cff35;background:radial-gradient(ellipse at var(--mx,50%) var(--my,50%),#9bb7ff20,transparent 55%);opacity:0;transition:opacity .3s;}
 .hero-visual.is-pointed::after {opacity:1;}
 .explore-strip {display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-block:0 1.5rem;}
@@ -1445,7 +1445,7 @@ input::placeholder {
 @media (hover:none),(pointer:coarse) {.motion-hint {display:none;}}
 @media (max-width:680px) {.hero-field {mask-image:linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent);opacity:.45;}.explore-strip {margin-bottom:1rem;}}
 /* Editorial project cards: a visible frame, subtle depth, a moving spotlight. */
-.project-card {position:relative;isolation:isolate;transition:transform .25s ease,box-shadow .25s,border-color .25s;}
+.project-card {position:relative;isolation:isolate;transition:transform .18s ease;}
 .project-card > a:first-child {overflow:hidden;display:block;}
 .project-card img {transition:transform .22s cubic-bezier(.2,.75,.25,1);}
 .project-card:hover,.project-card:focus-within {border-color:var(--accent);box-shadow:var(--shadow);}
@@ -1463,8 +1463,8 @@ input::placeholder {
 .discovery-heading h2 {margin:.75rem 0 1rem;max-width:12ch;}
 .discovery-body {min-width:0;}
 .path-controls {display:grid;border-top:1px solid var(--line);}
-.path-controls button {display:grid;grid-template-columns:2rem 1fr auto;align-items:center;text-align:left;gap:.65rem;background:transparent;border:0;border-bottom:1px solid var(--line);padding:1rem .6rem;color:var(--muted);font-weight:650;min-height:54px;transition:background .2s,color .2s,padding .2s;}
-.path-controls button[aria-pressed="true"] {background:var(--surface2);color:var(--text);padding-left:1rem;box-shadow:inset 3px 0 var(--accent);}
+.path-controls button {display:grid;grid-template-columns:2rem 1fr auto;align-items:center;text-align:left;gap:.65rem;background:transparent;border:0;border-bottom:1px solid var(--line);padding:1rem .6rem;color:var(--muted);font-weight:650;min-height:54px;transition:background .15s,color .15s;}
+.path-controls button[aria-pressed="true"] {background:var(--surface2);color:var(--text);box-shadow:inset 3px 0 var(--accent);}
 .path-controls button:hover {color:var(--accent);}
 .path-num {font: .75rem var(--mono);color:var(--accent);}
 .path-stage {margin-top:1rem;}
@@ -1572,7 +1572,7 @@ input::placeholder {
 
 /* === brand.css === */
 /* Maison SB — signature system. Blue remains the interaction colour. */
-:root { --signature: #80602e; --signature-gold: #d6b780; --brand-serif: Georgia, 'Times New Roman', serif; }
+:root { --signature: #705122; --signature-gold: #d6b780; --brand-serif: Georgia, 'Times New Roman', serif; }
 :root[data-theme=dark] { --signature: #d6b780; }
 .brand { flex: 0 0 auto; min-width: 0; width: 95px; letter-spacing: normal; line-height: 1; }
 .brand-art { display: block; width: 100%; }

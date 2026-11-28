@@ -1,4 +1,4 @@
-import { $ } from './utils.js?v=1.9.1';
+import { $ } from './utils.js?v=1.9.2';
 export const validEmail = value => typeof value === 'string' && /^[^\s@?&#]+@[^\s@?&#]+\.[^\s@?&#]+$/.test(value);
 export function initContact(social, i18n) { const form = $('#contact-form'); if (!form)
     return () => { }; const status = $('#contact-status'), button = $('#contact-submit'); const email = validEmail(social.email) ? social.email : ''; let requested = false; function update() { button.disabled = !email; status.textContent = i18n.t(email ? (requested ? 'contact.opened' : 'contact.ready') : 'contact.notready'); } form.addEventListener('submit', e => { e.preventDefault(); if (!email || !form.reportValidity())

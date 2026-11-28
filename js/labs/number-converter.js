@@ -1,4 +1,4 @@
-import { $ } from '../utils.js?v=1.9.1';
+import { $ } from '../utils.js?v=1.9.2';
 // BigInt avoids rounding when converting large integers.
 export function convertNumber(raw, base) { const value = raw.trim(); const pattern = { 2: /^[01]{1,64}$/, 10: /^[0-9]{1,64}$/, 16: /^[0-9a-fA-F]{1,64}$/ }[base]; if (!pattern?.test(value))
     return null; const n = BigInt((base === 2 ? '0b' : base === 16 ? '0x' : '') + value); return { dec: n.toString(10), bin: n.toString(2), hex: n.toString(16).toUpperCase() }; }

@@ -24,7 +24,8 @@ catch {
 try { document.documentElement.dataset.motion = localStorage.getItem('sb-motion') === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on'; }
 catch { document.documentElement.dataset.motion = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on'; }
   </script>
-  <link rel="stylesheet" href="css/main.css?v=1.9.1">
+  <link rel="stylesheet" href="css/main.css?v=1.9.2">
+  <link rel="modulepreload" href="js/main.js?v=1.9.2">
 
   <meta property="og:site_name" content="Shaquil Brito">
   <meta name="twitter:card" content="summary_large_image">
@@ -39,5 +40,5 @@ catch { document.documentElement.dataset.motion = matchMedia('(prefers-reduced-m
 <section class="wrap listing">
 <div class="filter-bar"><label><span data-i18n="search">Search…</span><input id="search" type="search" data-i18n-placeholder="search" placeholder="Search…"></label><label><span data-i18n="category">Category</span><select id="category"><option value="" data-i18n="all">All</option></select></label></div><p id="result-count" class="mono muted" aria-live="polite"></p><div id="listing" class="article-list" data-load></div></section></main>
 <footer class="site-footer"><div class="wrap footer-grid"><div><a class="brand" href="index.html" aria-label="Shaquil Brito — Home" data-i18n-aria="brand.home"><span class="brand-art"><img src="assets/logos/sb-light.svg" width="320" height="230" alt="" decoding="async"><img class="brand-dark" src="assets/logos/sb-dark.svg" width="320" height="230" alt="" decoding="async"></span></a><p class="footer-name brand-sr-only" data-profile="name">Shaquil Brito</p><p data-i18n="foot">A personal space for engineering, ideas and continuous growth.</p></div><div class="footer-links"><a href="about.html" data-i18n="nav.about">About</a><a href="projects.html" data-i18n="nav.projects">Projects</a><a href="journal.html" data-i18n="nav.journal">Journal</a><a href="labs.html" data-i18n="nav.labs">SB Labs</a><a href="resume.html" data-i18n="nav.resume">Resume</a><a href="contact.html" data-i18n="nav.contact">Contact</a><a href="immersive.html" data-i18n="immersive.nav">Explore</a></div><div><p class="eyebrow" data-i18n="social">Professional links</p><div data-social class="social-links"><!-- SEO START --><a href="https://github.com/shaquilbrito" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/shaquil-brito" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://www.instagram.com/shaquil.brito/" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.facebook.com/shaquilbrito.tech" rel="noopener noreferrer">Facebook ↗</a><!-- SEO END --></div><a href="contact.html" class="text-link" data-i18n="nav.contact">Contact</a></div></div><div class="wrap footer-bottom"><span>© <span data-year>2026</span> <span data-profile="name">Shaquil Brito</span> · <span data-profile="slogan">Where Logic Meets Art.</span></span><a href="#main" data-i18n="top">Back to top</a></div></footer>
-  <script type="module" src="js/main.js?v=1.9.1"></script></body></html>
+  <script type="module" src="js/main.js?v=1.9.2"></script></body></html>
 
