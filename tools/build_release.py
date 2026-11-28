@@ -23,6 +23,14 @@ for name in ['assets','css','js','data','locales']:
 for file in [*ROOT.glob('*.html'),ROOT/'favicon.svg',ROOT/'.nojekyll',ROOT/'robots.txt',ROOT/'sitemap.xml']:
  if file.suffix=='.html' and 'data-content-id=' in file.read_text(): continue
  shutil.copy2(file,dest/file.name)
+
+# Include valid IndexNow verification files.
+for file in ROOT.glob("*.txt"):
+    if file.stem.isascii() and 8 <= len(file.stem) <= 128:
+        if all(c.isalnum() or c == "-" for c in file.stem):
+            if file.read_text(encoding="utf-8").strip() == file.stem:
+                shutil.copy2(file, dest / file.name)
+
 for name in ['projects','articles']:
  file=dest/'data'/f'{name}.json'; rows=json.loads(file.read_text()); published=[r for r in rows if r.get('published') is True]
  for row in published:
