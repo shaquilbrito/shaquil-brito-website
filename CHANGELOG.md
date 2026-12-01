@@ -1,3 +1,12 @@
+## v1.9.3 — Launch readiness
+
+- Preserve existing English URLs and generate equivalent Portuguese URLs with self-canonical and reciprocal hreflang metadata.
+- Add branded JPEG share cards and project-specific cards from the existing illustrations.
+- Add optional Formspree contact delivery with bilingual status messages, duplicate prevention, timeout and mailto fallback.
+- Add optional Cloudflare Web Analytics, disabled by default, with privacy preference guards.
+- Prepare Article structured data and crawlable listings for future published articles.
+- Validate the production artifact before GitHub Pages deployment. Keep IndexNow and the optimized favicon.
+
 ## v1.9.2 — Delivery refinements
 
 - Re-encode portrait variants and add a 360px source; refine responsive sizing.

@@ -403,5 +403,16 @@
   "immersive.journey.qiDevelopment": "Sistema QI em desenvolvimento — código privado desfocado.",
   "immersive.journey.openMemories": "Ver o diário fotográfico",
   "repository.private": "Repositório de código privado",
-  "brand.philosophy": "A arte de evoluir."
+  "brand.philosophy": "A arte de evoluir.",
+  "contact.directNote": "O teu nome, e-mail, assunto e mensagem são enviados à Formspree para encaminhar o pedido. Não incluas informações sensíveis.",
+  "contact.send": "Enviar mensagem",
+  "contact.sending": "A enviar a mensagem…",
+  "contact.sent": "A tua mensagem foi aceite. Obrigado!",
+  "contact.failed": "Não foi possível confirmar o envio. O rascunho foi mantido. Tenta novamente mais tarde ou utiliza a ligação de e-mail.",
+  "contact.directReady": "A mensagem só é enviada quando seleccionares Enviar mensagem.",
+  "privacy.title": "Privacidade e contactos",
+  "privacy.body": "As ligações de e-mail abrem a tua aplicação de correio. Se o envio directo estiver activo, a Formspree processa os dados que enviares. Evita informações sensíveis. Se as estatísticas estiverem activas, a Cloudflare Web Analytics mede a utilização e o desempenho. As preferências de idioma, tema e animações são guardadas localmente no navegador.",
+  "privacy.analytics": "Sobre a Cloudflare Web Analytics",
+  "privacy.forms": "Política de privacidade da Formspree",
+  "privacy.link": "Privacidade"
 }

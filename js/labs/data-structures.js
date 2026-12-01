@@ -1,4 +1,4 @@
-import { $, el } from '../utils.js?v=1.9.2';
+import { $, el } from '../utils.js?v=1.9.3';
 export function initStructures(i18n) { const input = $('#structure-input'); if (!input)
     return () => { }; const structures = { stack: [], queue: [] }; let mode = 'stack', message = '', vars = {}; const visual = $('#structure-visual'); function render() { const items = structures[mode]; $('#stack-mode').setAttribute('aria-pressed', String(mode === 'stack')); $('#queue-mode').setAttribute('aria-pressed', String(mode === 'queue')); $('#structure-caption').textContent = i18n.t('labs.' + mode + 'caption'); visual.replaceChildren(); if (!items.length)
     visual.append(el('span', 'muted', i18n.t('labs.empty'))); items.forEach((value, i) => { const next = mode === 'stack' ? i === items.length - 1 : i === 0; const cell = el('div', 'structure-cell' + (next ? ' next' : ''), value); if (next)

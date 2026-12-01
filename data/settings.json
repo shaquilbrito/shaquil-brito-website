@@ -1,5 +1,7 @@
 {
   "showDrafts": false,
   "defaultLanguage": "en",
-  "showArticleDrafts": false
+  "showArticleDrafts": false,
+  "contactFormEndpoint": "",
+  "analyticsToken": ""
 }

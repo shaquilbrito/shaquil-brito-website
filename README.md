@@ -1,4 +1,4 @@
-# Shaquil Brito — Personal Brand Website v1.9.2
+# Shaquil Brito — Personal Brand Website v1.9.3
 
 **Where Logic Meets Art.** Website pessoal estático, bilingue e modular, para revisão local antes da publicação. Oito secções principais (incluindo Explorar), duas páginas de detalhe e uma página 404.
 
@@ -101,3 +101,7 @@ Consulta `docs/UPDATE_V1.9.1.md` para as alterações, testes e checklist de pub
 
 ## v1.9.2 — Delivery refinements
 See `docs/UPDATE_V1.9.2.md`.
+
+## v1.9.3 — Launch readiness
+
+See `docs/UPDATE_V1.9.3.md` for bilingual production routes, share cards, optional contact and analytics configuration, deployment validation and manual checks.

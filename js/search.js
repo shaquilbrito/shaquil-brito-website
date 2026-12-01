@@ -1,4 +1,4 @@
-import { $, el, normalize } from './utils.js?v=1.9.2';
+import { $, el, normalize } from './utils.js?v=1.9.3';
 export function initListing(items, renderer, i18n, project = false) { const root = $('#listing'); if (!root)
     return () => { }; const search = $('#search'), category = $('#category'), tech = $('#technology'); const { t, local } = i18n; function options(select, values) { if (!select)
     return; const old = select.value; select.replaceChildren(new Option(t('all'), '')); for (const [value, label] of values)

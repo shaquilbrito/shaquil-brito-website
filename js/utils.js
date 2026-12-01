@@ -24,7 +24,11 @@ catch {
 } }
 export function safeLocal(value) { if (typeof value !== 'string' || !value || !/^assets\/[\w./ -]+$/.test(value) || value.split('/').includes('..'))
     return null; return value; }
-export function link(href, label, cls = 'text-link', external = false) { const a = el('a', cls, label); a.href = href; if (external) {
+export function localizedHref(href) {
+    if (document.documentElement?.dataset?.siteLanguage !== 'pt' || typeof href !== 'string') return href;
+    return /^(?:index|about|projects|journal|labs|resume|contact|immersive|(?:project|article)-(?!details\.html)[a-z0-9-]+)\.html(?:#.*)?$/.test(href) ? 'pt-' + href : href;
+}
+export function link(href, label, cls = 'text-link', external = false) { const a = el('a', cls, label); a.href = localizedHref(href); if (external) {
     a.target = '_blank';
     a.rel = 'noopener noreferrer';
 } return a; }

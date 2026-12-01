@@ -30,19 +30,23 @@ def asset(root, value):
 def script(value):
     return '<script type="application/ld+json">' + json.dumps(value, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
 
-def set_head(html, title, description, *, base=None, path=None, picture=None, schema=None, typ='website'):
+def set_head(html, title, description, *, base=None, path=None, picture=None, schema=None, typ='website', lang='en'):
     html = re.sub(r'<title>.*?</title>', lambda _: '<title>'+esc(title)+'</title>', html, count=1, flags=re.S)
     for key, val in [('name="description"',description), ('property="og:title"',title), ('property="og:description"',description), ('property="og:type"',typ), ('name="robots"','index, follow' if base and path is not None else 'noindex, follow')]:
         replacement = f'<meta {key} content="{esc(val)}">'
         html = re.sub(r'<meta '+key+r' content="[^"]*">', lambda _:replacement, html, count=1)
     html = re.sub(r'\s*<script type="application/ld\+json">.*?</script>', '', html, flags=re.S)
-    html = re.sub(r'\s*<link rel="canonical"[^>]*>|\s*<meta (?:property="og:(?:url|image|image:alt|site_name)"|name="twitter:(?:card|title|description|image)")[^>]*>', '', html)
-    head = ['<meta property="og:site_name" content="Shaquil Brito">', '<meta name="twitter:card" content="summary_large_image">', f'<meta name="twitter:title" content="{esc(title)}">', f'<meta name="twitter:description" content="{esc(description)}">']
+    html = re.sub(r'\s*<link rel="canonical"[^>]*>|\s*<meta (?:property="og:(?:url|image(?::(?:alt|width|height|type))?|site_name|locale)"|name="twitter:(?:card|title|description|image)")[^>]*>', '', html)
+    head = [f'<meta property="og:locale" content="{"pt_MZ" if lang=="pt" else "en_US"}">', '<meta property="og:site_name" content="Shaquil Brito">', '<meta name="twitter:card" content="summary_large_image">', f'<meta name="twitter:title" content="{esc(title)}">', f'<meta name="twitter:description" content="{esc(description)}">']
     if base and path is not None:
+        # Use a square PNG in production for Google Search favicon compatibility.
+        html = re.sub(r'<link rel="icon"[^>]*>', lambda _: '<link rel="icon" type="image/png" sizes="96x96" href="'+esc(base+'assets/icons/favicon-96.png')+'">', html, count=1)
         url = base + path
         head += [f'<link rel="canonical" href="{esc(url)}">', f'<meta property="og:url" content="{esc(url)}">']
         if picture:
-            head += [f'<meta property="og:image" content="{esc(base + picture)}">', f'<meta name="twitter:image" content="{esc(base + picture)}">']
+            head += [f'<meta property="og:image" content="{esc(base + picture)}">', f'<meta name="twitter:image" content="{esc(base + picture)}">', f'<meta property="og:image:alt" content="{esc(title)}">']
+            if picture.startswith('assets/images/share/'):
+                head += ['<meta property="og:image:width" content="1200">','<meta property="og:image:height" content="630">','<meta property="og:image:type" content="image/jpeg">']
     if schema:
         head.append(script(schema))
     return html.replace('</head>', '\n  '+'\n  '.join(head)+'\n</head>', 1)
@@ -95,6 +99,15 @@ def project_cards(root, rows):
         out.append(f'<article class="project-card"><a href="{href}">{image}</a><div class="card-body"><h3><a href="{href}">{esc(r["name"])}</a></h3>{paragraph(r["description"])}</div></article>')
     return ''.join(out)
 
+def article_cards(root, rows, labels):
+    out=[]
+    for r in rows:
+        img=asset(root,r.get('image'))
+        picture=f'<img src="{esc(img)}" alt="{esc(local(r.get("imageAlt")) or labels["articleAlt"])}" width="800" height="480" loading="lazy">' if img else ''
+        title=esc(local(r['title'])); href=esc(r['publicPath'])
+        out.append(f'<article class="article-row">{picture}<div><h3><a href="{href}">{title}</a></h3>{paragraph(r["description"])}</div><a class="text-link" href="{href}">{esc(labels["read"])} ↗</a></article>')
+    return ''.join(out)
+
 def generate(root: Path, base=None):
     profile=read(root,'data/profile.json'); social=read(root,'data/social-links.json'); labels=read(root,'locales/en.json')
     full_name='Shaquil Zurate Brito'; name=profile['name']; photo=asset(root,profile['portrait']); bio=local(profile['bio'])
@@ -126,7 +139,12 @@ def generate(root: Path, base=None):
             filename=r['publicPath']; ident='project-detail' if kind=='projects' else 'article-detail'; attr='data-content-id'
             title=r['name'] if kind=='projects' else local(r['title']); description=local(r['description']); body=project_content(root,r,labels) if kind=='projects' else article_content(root,r,labels)
             html=section_replace(template,ident,body).replace(f'id="{ident}"',f'id="{ident}" {attr}="{esc(r["id"])}"',1)
-            html=set_head(html,title+' | Shaquil Brito',description,base=base,path=filename,picture=photo,typ='website' if kind=='projects' else 'article')
+            picture=asset(root,'assets/images/share/'+r['id']+'.jpg') or 'assets/images/share/brand.jpg'
+            article_schema=None
+            if kind=='articles' and base:
+                article_schema={'@context':'https://schema.org','@type':'Article','headline':title,'description':description,'author':{'@type':'Person','@id':base+'#person','name':name,'url':base+'about.html'},'mainEntityOfPage':base+filename,'image':base+picture,'inLanguage':'en'}
+                if re.fullmatch(r'\d{4}-\d{2}-\d{2}',(r.get('date') or '')):article_schema['datePublished']=r['date']
+            html=set_head(html,title+' | Shaquil Brito',description,base=base,path=filename,picture=picture,schema=article_schema,typ='website' if kind=='projects' else 'article')
             (root/filename).write_text(html); public.append(filename)
     cards=project_cards(root,all_rows['projects']); featured=project_cards(root,[r for r in all_rows['projects'] if r.get('featured')][:3])
     socials=''.join(f'<a href="{esc(social[k])}" rel="noopener noreferrer">{label} ↗</a>' for k,label in [('github','GitHub'),('linkedin','LinkedIn'),('instagram','Instagram'),('facebook','Facebook')] if https(social.get(k)))
@@ -137,16 +155,20 @@ def generate(root: Path, base=None):
             title='Shaquil Brito | Computer Engineering & Software Development'
             description='Shaquil Zurate Brito, Computer Engineering student at Eduardo Mondlane University in Maputo, Mozambique. Explore Python, Django and software projects.'
             html=section_replace(html,'featured-projects',featured)
+            html=section_replace(html,'featured-articles',article_cards(root,[r for r in all_rows['articles'] if r.get('featured')][:3],labels))
         if page=='about':
             title='About Shaquil Zurate Brito | Computer Engineering Student'; description=bio
             html=re.sub(r'(<p\b[^>]*data-profile="about"[^>]*>).*?(</p>)',lambda m:m[1]+esc(local(profile['about']))+m[2],html,count=1,flags=re.S)
         if page=='projects': html=section_replace(html,'listing',cards)
+        if page=='journal': html=section_replace(html,'listing',article_cards(root,all_rows['articles'],labels))
         # Preserve the existing JS-controlled social layout, but provide crawlable links.
         html=re.sub(r'(<div\b[^>]*\bdata-social(?:="[^"]*")?[^>]*>)(?:<!-- SEO START -->.*?<!-- SEO END -->)?(</div>)',lambda m:m[1]+'<!-- SEO START -->'+socials+'<!-- SEO END -->'+m[2],html,flags=re.S)
         path='' if page=='index' else page+'.html'
-        html=set_head(html,title,description,base=base,path=path,picture=photo,schema=schema if page=='about' else ({'@context':'https://schema.org','@type':'WebSite','name':name,'url':base,'publisher':{'@id':base+'#person'}} if page=='index' and base else None))
+        html=set_head(html,title,description,base=base,path=path,picture='assets/images/share/brand.jpg',schema=schema if page=='about' else ({'@context':'https://schema.org','@type':'WebSite','name':name,'url':base,'publisher':{'@id':base+'#person'}} if page=='index' and base else None))
         file.write_text(html);public.append(path)
     if base:
+        from seo_localized import generate_localized
+        public += generate_localized(root,base,public,all_rows,profile,schema,(set_head,section_replace,project_content,article_content,project_cards,article_cards,asset))
         ns='http://www.sitemaps.org/schemas/sitemap/0.9';register_namespace('',ns);xml=Element('{'+ns+'}urlset')
         for path in sorted(public): SubElement(SubElement(xml,'{'+ns+'}url'),'{'+ns+'}loc').text=base+path
         ElementTree(xml).write(root/'sitemap.xml',encoding='utf-8',xml_declaration=True)

@@ -1,4 +1,4 @@
-import { $, $$, el, json, link, safeLocal } from './utils.js?v=1.9.2';
+import { localizedHref, $, $$, el, json, link, safeLocal } from './utils.js?v=1.9.3';
 
 // A small, local command interpreter. Input is never evaluated or sent anywhere.
 const commandLinks = Object.freeze({about:'about.html', projects:'projects.html', skills:'about.html#skills', philosophy:'#thinking-philosophy', poetry:'#thinking-poetry', contact:'contact.html', journey:'#journey', globe:'#globe', labs:'labs.html'});
@@ -57,7 +57,7 @@ function initUniverse(t) {
         $('#ix-star-number').textContent=String(current+1).padStart(2,'0')+' / 06';
         $('#ix-star-title').textContent=t('immersive.star.'+id);
         $('#ix-star-body').textContent=t('immersive.star.'+id+'.body');
-        $('#ix-star-link').href=links[id];$('#ix-star-link-text').textContent=t('immersive.star.read');
+        $('#ix-star-link').href=localizedHref(links[id]);$('#ix-star-link-text').textContent=t('immersive.star.read');
     }
     buttons.forEach((b,i)=>b.addEventListener('click',()=>{current=i;render();}));render();return render;
 }

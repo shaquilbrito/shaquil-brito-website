@@ -1,16 +1,17 @@
-import { $, $$, el, json, link, tags, safeExternal, safeLocal } from './utils.js?v=1.9.2';
-import { initMemories } from './memories.js?v=1.9.2';
-import { createLanguage } from './language.js?v=1.9.2';
-import { initMotion } from './motion.js?v=1.9.2';
-import { initImmersive, initMagnetic } from './immersive.js?v=1.9.2';
-import { initTheme } from './theme.js?v=1.9.2';
-import { initNavigation, initNavigationPrefetch } from './navigation.js?v=1.9.2';
-import { projectCard, projectDetail } from './projects.js?v=1.9.2';
-import { articleRow, articleDetail } from './journal.js?v=1.9.2';
-import { initListing } from './search.js?v=1.9.2';
-import { initContact, validEmail } from './contact.js?v=1.9.2';
-import { initConverter } from './labs/number-converter.js?v=1.9.2';
-import { initStructures } from './labs/data-structures.js?v=1.9.2';
+import { initAnalytics } from './analytics.js?v=1.9.3';
+import { $, $$, el, json, link, tags, safeExternal, safeLocal } from './utils.js?v=1.9.3';
+import { initMemories } from './memories.js?v=1.9.3';
+import { createLanguage } from './language.js?v=1.9.3';
+import { initMotion } from './motion.js?v=1.9.3';
+import { initImmersive, initMagnetic } from './immersive.js?v=1.9.3';
+import { initTheme } from './theme.js?v=1.9.3';
+import { initNavigation, initNavigationPrefetch } from './navigation.js?v=1.9.3';
+import { projectCard, projectDetail } from './projects.js?v=1.9.3';
+import { articleRow, articleDetail } from './journal.js?v=1.9.3';
+import { initListing } from './search.js?v=1.9.3';
+import { initContact, validEmail } from './contact.js?v=1.9.3';
+import { initConverter } from './labs/number-converter.js?v=1.9.3';
+import { initStructures } from './labs/data-structures.js?v=1.9.3';
 initTheme();
 initNavigation();
 initNavigationPrefetch();
@@ -89,14 +90,15 @@ async function boot() {
         refreshListing = initListing(projects, projectCard, i18n, true);
     if (page === 'journal')
         refreshListing = initListing(articles, articleRow, i18n);
-    const updateContact = initContact(social, i18n), updateConverter = initConverter(i18n), updateStructures = initStructures(i18n);
+    const updateContact = initContact(social, i18n, settings), updateConverter = initConverter(i18n), updateStructures = initStructures(i18n);
     $('#print-cv')?.addEventListener('click', () => print());
     render();
+    initAnalytics(settings, page);
     if (failed.length) { const notice = el('p', 'notice wrap'); notice.setAttribute('role', 'status'); notice.textContent = 'Some content could not load. / Alguns conteúdos não puderam ser carregados.'; $('#main')?.prepend(notice); }
     const updateMotion = initMotion(i18n);
     initMagnetic();
     const updateImmersive = page === 'immersive' ? initImmersive(i18n, timeline) : () => {};
-    $('#language').addEventListener('click', () => { i18n.toggle(); render(false); updateContact(); updateConverter(); updateStructures(); updateMotion(); updateImmersive(); });
+    $('#language').addEventListener('click', () => { if (document.documentElement.dataset.siteLanguage) return; i18n.toggle(); render(false); updateContact(); updateConverter(); updateStructures(); updateMotion(); updateImmersive(); });
 }
 boot().catch(error => { console.error(error); const msg = 'Content could not load. Use a local HTTP server; see README.md. / Não foi possível carregar o conteúdo. Consulta o README.md.'; $$('[data-load]').forEach(n => n.replaceChildren(el('p', 'empty', msg))); if (!$$('[data-load]').length)
     $('#main').prepend(el('p', 'notice', msg)); });

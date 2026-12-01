@@ -1,4 +1,4 @@
-import { read, save } from './utils.js?v=1.9.2';
+import { read, save } from './utils.js?v=1.9.3';
 
 // Decorative network: deterministic positions, limited density and DPR, no dependencies.
 export function makeNodes(width, height) {

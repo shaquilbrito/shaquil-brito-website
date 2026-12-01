@@ -403,5 +403,16 @@
   "immersive.journey.qiDevelopment": "Sistema QI in development — private code obscured.",
   "immersive.journey.openMemories": "View the photo journal",
   "repository.private": "Private source repository",
-  "brand.philosophy": "The Art of Becoming."
+  "brand.philosophy": "The Art of Becoming.",
+  "contact.directNote": "Your name, email, subject and message are sent to Formspree to forward your request. Do not include sensitive information.",
+  "contact.send": "Send message",
+  "contact.sending": "Sending your message…",
+  "contact.sent": "Your message was accepted. Thank you!",
+  "contact.failed": "Your message could not be confirmed. Your draft is still here. Try again later or use the email link.",
+  "contact.directReady": "Your message will be sent only when you select Send message.",
+  "privacy.title": "Privacy and contact",
+  "privacy.body": "Email links open your email application. If direct messaging is enabled, Formspree processes the details you submit. Please avoid sensitive information. If visitor analytics are enabled, Cloudflare Web Analytics measures usage and performance. Your language, theme and motion preferences are stored locally in your browser.",
+  "privacy.analytics": "About Cloudflare Web Analytics",
+  "privacy.forms": "Formspree privacy policy",
+  "privacy.link": "Privacy"
 }

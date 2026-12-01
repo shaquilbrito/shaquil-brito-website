@@ -55,12 +55,12 @@ import subprocess,sys
 subprocess.run([sys.executable,str(ROOT/'tools/build_css.py'),'--check'],check=True)
 for p in ROOT.glob('*.html'):
     html=p.read_text(); assert html.count('rel="stylesheet"')==1,p
-    assert 'css/main.css?v=1.9.2' in html and 'js/main.js?v=1.9.2' in html,p
+    assert 'css/main.css?v=1.9.3' in html and 'js/main.js?v=1.9.3' in html,p
     assert 'src="js/preflight.js"' not in html,p
 for w in (360,480,720):
     assert (ROOT/f'assets/images/profile/portrait-{w}.webp').stat().st_size < (ROOT/'assets/images/profile/portrait-real.webp').stat().st_size
 print('PASS: CSS bundle freshness, cache versions and smaller responsive portraits')
 
 for p in ROOT.glob("*.html"):
-    assert 'rel="modulepreload" href="js/main.js?v=1.9.2"' in p.read_text(), p
+    assert 'rel="modulepreload" href="js/main.js?v=1.9.3"' in p.read_text(), p
 print("PASS: early main-module discovery")

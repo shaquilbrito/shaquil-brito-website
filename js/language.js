@@ -1,6 +1,7 @@
-import { $, $$, read, save } from './utils.js?v=1.9.2';
+import { $, $$, read, save } from './utils.js?v=1.9.3';
 export function createLanguage(dictionaries, defaultLanguage = 'en') {
-    let lang = ['en', 'pt'].includes(read('sb-language')) ? read('sb-language') : defaultLanguage;
+    const fixed = document.documentElement.dataset?.siteLanguage;
+    let lang = ['en', 'pt'].includes(fixed) ? fixed : ['en', 'pt'].includes(read('sb-language')) ? read('sb-language') : defaultLanguage;
     if (!dictionaries[lang])
         lang = 'en';
     const t = (key, vars = {}) => Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, () => String(v)), dictionaries[lang][key] ?? dictionaries.en[key] ?? key);
